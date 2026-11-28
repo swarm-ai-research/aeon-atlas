@@ -1,11 +1,10 @@
-*4 new forks live — 2026-11-24*
+*New fork live — 2026-11-28 — ufodollar/aeon-ufodollar*
 
-The fleet picked up 4 first-time activators in the last day.
+@ufodollar just ran their first workflow on Aeon. Welcome to the running fleet.
 
-- @Skalda555 — Skalda555/aeon (1 star)
-- @ukiyo-p — ukiyo-p/aeon (0 stars)
-- @CamillaTeston — CamillaTeston/aeon (0 stars)
-- @Kodawari10 — Kodawari10/aeon (0 stars)
+Stars: 0
+First run: skill: heartbeat
+When: ~1h ago
 
-Parent: aeonfun/aeon
-Full list will land in Sunday's fork-cohort digest.
+Fork: https://github.com/ufodollar/aeon-ufodollar
+Run: https://github.com/ufodollar/aeon-ufodollar/actions/runs/46183622882

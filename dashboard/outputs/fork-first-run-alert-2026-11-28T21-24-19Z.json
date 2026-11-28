@@ -1,0 +1,94 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "New fork live — 2026-11-28"
+      },
+      "children": [
+        "stack_main"
+      ]
+    },
+    "stack_main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_fork",
+        "text_message",
+        "sep_1",
+        "text_stars",
+        "text_firstrun",
+        "text_when",
+        "sep_2",
+        "link_fork",
+        "link_run"
+      ]
+    },
+    "heading_fork": {
+      "type": "Heading",
+      "props": {
+        "text": "ufodollar/aeon-ufodollar",
+        "level": "h3"
+      }
+    },
+    "text_message": {
+      "type": "Text",
+      "props": {
+        "text": "@ufodollar just ran their first workflow on Aeon. Welcome to the running fleet.",
+        "variant": "body"
+      }
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text_stars": {
+      "type": "Text",
+      "props": {
+        "text": "Stars: 0",
+        "variant": "caption"
+      }
+    },
+    "text_firstrun": {
+      "type": "Text",
+      "props": {
+        "text": "First run: skill: heartbeat",
+        "variant": "caption"
+      }
+    },
+    "text_when": {
+      "type": "Text",
+      "props": {
+        "text": "When: ~1h ago",
+        "variant": "caption"
+      }
+    },
+    "sep_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link_fork": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Fork: ufodollar/aeon-ufodollar",
+        "href": "https://github.com/ufodollar/aeon-ufodollar"
+      }
+    },
+    "link_run": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Run",
+        "href": "https://github.com/ufodollar/aeon-ufodollar/actions/runs/46183622882"
+      }
+    }
+  }
+}
