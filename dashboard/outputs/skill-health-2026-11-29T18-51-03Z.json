@@ -1,0 +1,83 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Health"
+      },
+      "children": [
+        "stack"
+      ]
+    },
+    "stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "header-stack",
+        "text-telemetry",
+        "text-followup",
+        "alert-forkcohort",
+        "text-issues"
+      ]
+    },
+    "header-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ok",
+        "stat"
+      ]
+    },
+    "badge-ok": {
+      "type": "Badge",
+      "props": {
+        "text": "OK",
+        "variant": "default"
+      }
+    },
+    "stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Skills Healthy",
+        "value": "25/26"
+      }
+    },
+    "text-telemetry": {
+      "type": "Text",
+      "props": {
+        "text": "All telemetry-bearing skills green (SR ≥ 0.92, 0 consecutive failures, no failed/degraded/flapping).",
+        "variant": "body"
+      }
+    },
+    "text-followup": {
+      "type": "Text",
+      "props": {
+        "text": "follow-up-patrol cleared its prior NO-DATA (first run 11-24).",
+        "variant": "body"
+      }
+    },
+    "alert-forkcohort": {
+      "type": "Alert",
+      "props": {
+        "title": "fork-cohort STUCK",
+        "message": "Dispatched 10-25, no outcome (~35 days). Next retry tonight 19:00 UTC. Outside skill-health CRITICAL rule, tracked under heartbeat.",
+        "type": "warning"
+      }
+    },
+    "text-issues": {
+      "type": "Text",
+      "props": {
+        "text": "Open issues: 1 (ISS-011 scheduler gap, high) · Filed: 0 · Resolved: 0. (skill-runs API gated → cron-state-only partial run)",
+        "variant": "muted"
+      }
+    }
+  }
+}
