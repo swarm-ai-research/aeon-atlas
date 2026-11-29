@@ -1,14 +1,15 @@
-*Fork Skill Digest — 2026-11-22*
-58 forks disable operator-scorecard (upstream defaults on) — fleet is voting it as noise
+*Fork Skill Digest — 2026-11-29*
+60 forks disable operator-scorecard (upstream on) — fleet is voting it as noise
 
-Scanned 61 active forks; 59 are configured.
+Scanned 64 active forks; 61 are configured.
 
 Flip disable (upstream on → fleet off):
-- operator-scorecard — 58 forks (98.3%)
-- skill-health — 55 forks (93.2%)
+- operator-scorecard — 60 forks (98%)
+- skill-health — 52 forks (85%)
 
-New fork-only skills: Domimueller85/aeon (43 skills, new heavy customizer), domosta/flovia, hypurr-inc/hyperliquid-market-monitor
+New fork-only skills: SorenMoussavian/SorenOS-Aeon — ai2human-* (8 skills), anatomy, canister-audit
 
-Heaviest customizer: Domimueller85/aeon (76 overrides, fork-only/content)
+Heaviest customizer: Domimueller85/aeon (~80 overrides, fork-only)
+New entrant: SorenMoussavian/SorenOS-Aeon (~55 overrides, ai2human handoff pack)
 
-Full report: https://github.com/aeonframework/aeon-atlas/blob/main/articles/fork-skill-digest-2026-11-22.md
+Full report: https://github.com/aeonframework/aeon-atlas/blob/main/articles/fork-skill-digest-2026-11-29.md

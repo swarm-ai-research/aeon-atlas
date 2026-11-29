@@ -1,0 +1,281 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Fork Skill Digest — 2026-11-29",
+        "description": "60 forks disable operator-scorecard (upstream on) — fleet is voting it as noise"
+      },
+      "children": [
+        "stat",
+        "sep1",
+        "disable-section",
+        "sep2",
+        "new-skills-section",
+        "sep3",
+        "customizers-section",
+        "sep4",
+        "report-link"
+      ]
+    },
+    "stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks Scanned",
+        "value": "64 active",
+        "delta": "61 configured"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "disable-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "disable-heading",
+        "disable-items"
+      ]
+    },
+    "disable-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Flip disable (upstream on → fleet off)",
+        "level": "h3"
+      }
+    },
+    "disable-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "item-scorecard",
+        "item-health"
+      ]
+    },
+    "item-scorecard": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-scorecard",
+        "text-scorecard"
+      ]
+    },
+    "badge-scorecard": {
+      "type": "Badge",
+      "props": {
+        "text": "operator-scorecard",
+        "variant": "outline"
+      }
+    },
+    "text-scorecard": {
+      "type": "Text",
+      "props": {
+        "text": "60 forks (98%)",
+        "variant": "body"
+      }
+    },
+    "item-health": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-health",
+        "text-health"
+      ]
+    },
+    "badge-health": {
+      "type": "Badge",
+      "props": {
+        "text": "skill-health",
+        "variant": "outline"
+      }
+    },
+    "text-health": {
+      "type": "Text",
+      "props": {
+        "text": "52 forks (85%)",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "new-skills-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "new-skills-heading",
+        "sorenos-entry"
+      ]
+    },
+    "new-skills-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "New fork-only skills",
+        "level": "h3"
+      }
+    },
+    "sorenos-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "sorenos-name",
+        "sorenos-badges"
+      ]
+    },
+    "sorenos-name": {
+      "type": "Text",
+      "props": {
+        "text": "SorenMoussavian/SorenOS-Aeon",
+        "variant": "lead"
+      }
+    },
+    "sorenos-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ai2human",
+        "badge-anatomy",
+        "badge-canister"
+      ]
+    },
+    "badge-ai2human": {
+      "type": "Badge",
+      "props": {
+        "text": "ai2human-* (8 skills)",
+        "variant": "secondary"
+      }
+    },
+    "badge-anatomy": {
+      "type": "Badge",
+      "props": {
+        "text": "anatomy",
+        "variant": "secondary"
+      }
+    },
+    "badge-canister": {
+      "type": "Badge",
+      "props": {
+        "text": "canister-audit",
+        "variant": "secondary"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "customizers-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "customizers-heading",
+        "heaviest-item",
+        "entrant-item"
+      ]
+    },
+    "customizers-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Customization Activity",
+        "level": "h3"
+      }
+    },
+    "heaviest-item": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-heaviest",
+        "text-heaviest"
+      ]
+    },
+    "badge-heaviest": {
+      "type": "Badge",
+      "props": {
+        "text": "Heaviest customizer",
+        "variant": "default"
+      }
+    },
+    "text-heaviest": {
+      "type": "Text",
+      "props": {
+        "text": "Domimueller85/aeon — ~80 overrides (fork-only)",
+        "variant": "body"
+      }
+    },
+    "entrant-item": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-entrant",
+        "text-entrant"
+      ]
+    },
+    "badge-entrant": {
+      "type": "Badge",
+      "props": {
+        "text": "New entrant",
+        "variant": "default"
+      }
+    },
+    "text-entrant": {
+      "type": "Text",
+      "props": {
+        "text": "SorenMoussavian/SorenOS-Aeon — ~55 overrides (ai2human handoff pack)",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "report-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Fork Skill Digest Report",
+        "href": "https://github.com/aeonframework/aeon-atlas/blob/main/articles/fork-skill-digest-2026-11-29.md",
+        "source": "GitHub"
+      }
+    }
+  }
+}
