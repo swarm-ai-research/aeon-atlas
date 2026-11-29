@@ -1,0 +1,95 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Leaderboard — 2026-11-29",
+        "description": "auto-workflow jumped from rank 9 to rank 3 this week"
+      },
+      "children": [
+        "context",
+        "top-skills",
+        "fleet-note",
+        "separator",
+        "full-report"
+      ]
+    },
+    "context": {
+      "type": "Text",
+      "props": {
+        "text": "Top 5 across 25 configured forks (of 64 active)",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "top-skills": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Skill",
+          "Forks",
+          "Trend"
+        ],
+        "rows": [
+          [
+            "1",
+            "narrative-tracker",
+            "5 forks (20%)",
+            "↑"
+          ],
+          [
+            "2",
+            "aeon-update",
+            "5 forks (20%)",
+            ""
+          ],
+          [
+            "3",
+            "auto-merge",
+            "4 forks (16%)",
+            "↑"
+          ],
+          [
+            "4",
+            "auto-workflow",
+            "4 forks (16%)",
+            "↑"
+          ],
+          [
+            "5",
+            "defi-overview",
+            "4 forks (16%)",
+            ""
+          ]
+        ]
+      },
+      "children": []
+    },
+    "fleet-note": {
+      "type": "Text",
+      "props": {
+        "text": "Fleet-only: aeon-update (5 forks — not in upstream)",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "separator": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "full-report": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full report",
+        "href": "https://github.com/aeonframework/aeon-atlas/blob/main/articles/skill-leaderboard-2026-11-29.md"
+      },
+      "children": []
+    }
+  }
+}
