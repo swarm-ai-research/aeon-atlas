@@ -1,20 +1,21 @@
 ## Summary
 
-**fleet-state ran: `FLEET_STATE_PARTIAL`** — notification skipped (quiet verdict gate).
+**fleet-state** ran for 2026-11-30 against parent `aeonfun/aeon`.
 
-**What happened:**
+**Data sources:**
+- `fork-cohort-state.json` — **missing** (cohort=unavailable; no bucket counts or transitions possible)
+- `fork-release-state.json` — present; `announced:[]` → 0 releases in last 7 days
+- `contributor-spotlight-history.json` — present; empty history → no spotlight pick
 
-| Source | Status | Detail |
-|--------|--------|--------|
-| fork-cohort-state.json | unavailable | fork-cohort still STUCK (last dispatched 2026-10-25, no success) |
-| fork-release-state.json | ok | `announced=[]` → 0 releases this week |
-| contributor-spotlight-history.json | ok (empty) | `history=[]` → no spotlight pick |
+**Verdict:** `STEADY: fleet cohort data pending · 0 releases this week`
 
-**Verdict:** `STEADY: 0 releases this week (cohort data pending)` — notify gate triggered quiet (STEADY + 0 releases + 0 transitions + not first run → no notification).
+**Notify gate:** STEADY + 0 releases + no transitions + not first run → **no notification sent**
+
+**Status:** `FLEET_STATE_PARTIAL`
 
 **Files written:**
-- `articles/fleet-state-2026-11-09.md` — digest article
-- `memory/topics/fleet-state.json` — updated snapshot + history (now 2 entries)
-- `memory/logs/2026-11-09.md` — activity log
+- `articles/fleet-state-2026-11-30.md` — synthesis digest
+- `memory/topics/fleet-state.json` — snapshot updated (history now 3 entries)
+- `memory/logs/2026-11-30.md` — log entry appended
 
-**Follow-up:** The root blocker is fork-cohort still stuck (ISS-011 / ISS-ongoing). Until fork-cohort runs successfully and writes `fork-cohort-state.json`, fleet-state will continue to degrade to `FLEET_STATE_PARTIAL` with no cohort counts or transition data.
+**Follow-up:** `fork-cohort` needs to run and write `memory/topics/fork-cohort-state.json` before fleet-state can report bucket counts, transitions, or a meaningful fleet verdict. Three consecutive runs have recorded `totals: null`.

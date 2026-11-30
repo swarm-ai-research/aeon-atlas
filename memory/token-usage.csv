@@ -390,3 +390,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-11-28,fork-first-run-alert,claude-sonnet-4-6,23,14789,1156600,60808
 2026-11-29,api-health-probe,claude-opus-4-8,40,13575,770038,36359
 2026-11-29,fork-contributor-leaderboard,claude-sonnet-4-6,18,5583,672485,30032
+2026-11-30,fleet-state,claude-sonnet-4-6,14,9322,491383,30578
