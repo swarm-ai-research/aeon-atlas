@@ -1,0 +1,135 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Freshness — 2026-11-30"
+      },
+      "children": [
+        "alert-main",
+        "separator-1",
+        "heading-worst",
+        "stack-worst",
+        "separator-2",
+        "heading-cleared",
+        "alert-cleared",
+        "separator-3",
+        "heading-action",
+        "text-action",
+        "link-full"
+      ]
+    },
+    "alert-main": {
+      "type": "Alert",
+      "props": {
+        "title": "🔴 FRESHNESS_STALE",
+        "message": "4 of 25 dependencies flagged across 2 of 26 enabled consumers",
+        "type": "error"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-worst": {
+      "type": "Heading",
+      "props": {
+        "text": "Worst",
+        "level": "h3"
+      }
+    },
+    "stack-worst": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "item-worst-1",
+        "item-worst-2",
+        "item-worst-3",
+        "item-worst-4"
+      ]
+    },
+    "item-worst-1": {
+      "type": "Alert",
+      "props": {
+        "message": "fleet-state ← articles/fork-cohort-*.md (MISSING, fork-cohort stuck since 2026-10-25, class articles/weekly)",
+        "type": "warning"
+      }
+    },
+    "item-worst-2": {
+      "type": "Alert",
+      "props": {
+        "message": "fleet-state ← articles/fork-release-*.md (MISSING, weekly producer never ran, class articles/weekly)",
+        "type": "warning"
+      }
+    },
+    "item-worst-3": {
+      "type": "Alert",
+      "props": {
+        "message": "fleet-state ← articles/contributor-spotlight-*.md (MISSING, weekly producer never ran, class articles/weekly)",
+        "type": "warning"
+      }
+    },
+    "item-worst-4": {
+      "type": "Alert",
+      "props": {
+        "message": "contributor-spotlight ← articles/fork-cohort-*.md (MISSING, fork-cohort stuck since 2026-10-25, class articles/weekly)",
+        "type": "warning"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-cleared": {
+      "type": "Heading",
+      "props": {
+        "text": "Cleared",
+        "level": "h3"
+      }
+    },
+    "alert-cleared": {
+      "type": "Alert",
+      "props": {
+        "title": "✅ operator-scorecard ← fork-contributor-leaderboard",
+        "message": "ran 2026-11-29, 13-day flag resolved",
+        "type": "success"
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-action": {
+      "type": "Heading",
+      "props": {
+        "text": "Action",
+        "level": "h3"
+      }
+    },
+    "text-action": {
+      "type": "Text",
+      "props": {
+        "text": "Unblock fork-cohort (stuck `dispatched` since 2026-10-25) — all 4 flags resolve when it runs",
+        "variant": "lead"
+      }
+    },
+    "link-full": {
+      "type": "Link",
+      "props": {
+        "label": "View full article",
+        "href": "articles/skill-freshness-2026-11-30.md"
+      }
+    }
+  }
+}
