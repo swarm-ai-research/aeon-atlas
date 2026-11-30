@@ -1,19 +1,22 @@
-HEARTBEAT_OK · STATUS_PAGE=DEGRADED
+Heartbeat complete.
 
 ## Summary
 
-Ran the **heartbeat** skill for the 2026-11-28 20:00 UTC slot (executed 21:21 UTC, ~1h21m late).
+Ran the heartbeat skill for the 2026-11-30 08:00 UTC slot (executed ~09:07, ~1h late — within native-`schedule:` jitter tolerance). Soul files are empty templates, so neutral tone applies; no token-report files exist, so the Token pulse section is omitted.
 
-**Findings (all deduped — no notification sent):**
-- **P0:** No failed/chronic skills. Heartbeat self-check **🟢 CLEARED ~30.0h** (under 36h bar), but recovery still partial — the 11-27 20:00, 11-28 08:00 and 11-28 14:00 slots were dropped, so the clean 3-slot progression bar remains unmet. `fork-cohort` **🕸 STUCK ~34d** (dispatched 10-25, never reported back) — keeps Overall **🔴 DEGRADED**; next retry Sun 11-29 19:00.
-- **P1:** No urgent issues; 18 open PRs all within the known auto-managed/human set.
-- **P2:** Notification channels still 0/3 (Discord secret pending operator action since 09-13).
-- **P3:** fleet-scorecard recovered today; several dailies (skill-health, skill-freshness, api-health-probe, fork-first-run-alert) and the weekly cohorts remain stale — all folded under the ISS-011 scheduler quiet-window gap. No new state transition → ISS-011 unchanged.
+**Fleet verdict: 🔴 DEGRADED** — but no *new* attention items; everything is pre-existing and deduped.
 
-**Notification:** not sent — nothing new (self-check cleared, fork-cohort already notified, no new failures/PRs/urgent issues).
+- **P0:** No failed skills, no `consecutive_failures ≥ 3`, no chronic failures. `fork-cohort` still 🕸 STUCK (~36.5d, `dispatched` with no outcome since 2026-10-25) — already notified, keeps Overall DEGRADED. Heartbeat self-check at ~35.7h, just inside the 36h breach threshold (this run is the recovery after 4 consecutive dropped slots: 11-29 08:00 → 11-30 08:00).
+- **P1:** No urgent/open GitHub issues. 18 open PRs, all known tracked/auto-managed.
+- **P2:** Notification channels still 0/3 (Discord blocked on missing secret) — old.
+- **P3:** Stale skills all folded under ISS-011; most dailies have recovered.
 
-**Files modified:**
-- `docs/status.md` — regenerated (Overall 🔴 DEGRADED, 26 skills, 1 open issue, next run atlas 04:00 UTC)
-- `memory/logs/2026-11-28.md` — appended heartbeat log entry
+**Actions taken:**
+- Regenerated `docs/status.md` (Overall 🔴 DEGRADED, 26 skills sorted by last-run desc, 1 open issue ISS-011, next run api-health-probe 10:00 UTC).
+- Logged findings to `memory/logs/2026-11-30.md`.
+- **No notification sent** — nothing new (self-check not breached; fork-cohort stuck already notified).
+- ISS-011 left unedited (no state transition vs 11-27/11-28).
 
-**Follow-up (operator action still required):** durable offset-cron / external `workflow_dispatch` backstop for ISS-011; Discord webhook secret for notifications. These persist across runs and need operator intervention — the agent cannot self-resolve them.
+`HEARTBEAT_OK (no new items) · STATUS_PAGE=DEGRADED`
+
+**Follow-up (operator):** The durable fix for the recurring scheduler gap (redundant offset-cron or external `workflow_dispatch` backstop) remains operator-action-required; `fork-cohort` has now missed its weekly retry too (next Sun 12-06 19:00).
