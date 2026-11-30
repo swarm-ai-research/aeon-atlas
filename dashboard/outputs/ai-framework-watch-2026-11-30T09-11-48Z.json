@@ -1,0 +1,321 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "AI Framework Watch — 2026-11-30"
+      },
+      "children": [
+        "stack-header",
+        "sep1",
+        "alert-archived",
+        "sep2",
+        "stack-summary",
+        "sep3",
+        "stack-releaseweek",
+        "sep4",
+        "stack-topmovers",
+        "sep5",
+        "stack-releases-reading",
+        "sep6",
+        "stack-anchor",
+        "sep7",
+        "link-digest"
+      ]
+    },
+    "stack-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-releaseweek",
+        "text-releaseweek"
+      ]
+    },
+    "heading-releaseweek": {
+      "type": "Heading",
+      "props": {
+        "text": "Release Week",
+        "level": "h2"
+      }
+    },
+    "text-releaseweek": {
+      "type": "Text",
+      "props": {
+        "text": "4 frameworks shipped — langgraph, crewai, mastra, pydantic-ai",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "alert-archived": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "microsoft/autogen is now ARCHIVED",
+        "message": "Active development ended. Last release: python-v0.7.5 (Sep 2025)."
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-summary": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-tracked",
+        "stat-releases",
+        "stat-breaking"
+      ]
+    },
+    "stat-tracked": {
+      "type": "Stat",
+      "props": {
+        "label": "Frameworks Tracked",
+        "value": "9/9"
+      }
+    },
+    "stat-releases": {
+      "type": "Stat",
+      "props": {
+        "label": "Releases (7d)",
+        "value": "7"
+      }
+    },
+    "stat-breaking": {
+      "type": "Stat",
+      "props": {
+        "label": "Breaking Changes",
+        "value": "0"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-topmovers": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-topmovers",
+        "stat-langgraph",
+        "stat-crewai",
+        "stat-mastra",
+        "stat-pydantic",
+        "stat-dspy"
+      ]
+    },
+    "heading-topmovers": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Movers (21d Δ — baseline from 2026-11-09)",
+        "level": "h2"
+      }
+    },
+    "stat-langgraph": {
+      "type": "Stat",
+      "props": {
+        "label": "langchain-ai/langgraph",
+        "value": "45.6k",
+        "delta": "+929 · +2.1%",
+        "trend": "up"
+      }
+    },
+    "stat-crewai": {
+      "type": "Stat",
+      "props": {
+        "label": "crewAIInc/crewAI",
+        "value": "61.4k",
+        "delta": "+703 · +1.2%",
+        "trend": "up"
+      }
+    },
+    "stat-mastra": {
+      "type": "Stat",
+      "props": {
+        "label": "mastra-ai/mastra",
+        "value": "29.9k",
+        "delta": "+487 · +1.7%",
+        "trend": "up"
+      }
+    },
+    "stat-pydantic": {
+      "type": "Stat",
+      "props": {
+        "label": "pydantic/pydantic-ai",
+        "value": "21.5k",
+        "delta": "+362 · +1.7%",
+        "trend": "up"
+      }
+    },
+    "stat-dspy": {
+      "type": "Stat",
+      "props": {
+        "label": "stanfordnlp/dspy",
+        "value": "39.3k",
+        "delta": "+332 · +0.9%",
+        "trend": "up"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-releases-reading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-releases-reading",
+        "text-pydantic-release",
+        "text-langgraph-release",
+        "text-mastra-release",
+        "text-crewai-release"
+      ]
+    },
+    "heading-releases-reading": {
+      "type": "Heading",
+      "props": {
+        "text": "Releases Worth Reading",
+        "level": "h2"
+      }
+    },
+    "text-pydantic-release": {
+      "type": "Text",
+      "props": {
+        "text": "pydantic/pydantic-ai v2.77.0–v2.74.0 — 4 releases in 4 days (daily cadence)",
+        "variant": "body"
+      }
+    },
+    "text-langgraph-release": {
+      "type": "Text",
+      "props": {
+        "text": "langchain-ai/langgraph cli==0.4.44 — incremental CLI update",
+        "variant": "body"
+      }
+    },
+    "text-mastra-release": {
+      "type": "Text",
+      "props": {
+        "text": "mastra-ai/mastra @mastra/core@1.86.0 — weekly cadence continues",
+        "variant": "body"
+      }
+    },
+    "text-crewai-release": {
+      "type": "Text",
+      "props": {
+        "text": "crewAIInc/crewAI 1.15.45 — patch release",
+        "variant": "body"
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-anchor": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-anchor",
+        "grid-anchor-stats"
+      ]
+    },
+    "heading-anchor": {
+      "type": "Heading",
+      "props": {
+        "text": "Anchor (aeon)",
+        "level": "h2"
+      }
+    },
+    "grid-anchor-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "md"
+      },
+      "children": [
+        "stat-aeon-stars",
+        "stat-aeon-releases",
+        "stat-aeon-forks",
+        "stat-aeon-rank"
+      ]
+    },
+    "stat-aeon-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "801",
+        "delta": "+12 · 21d",
+        "trend": "up"
+      }
+    },
+    "stat-aeon-releases": {
+      "type": "Stat",
+      "props": {
+        "label": "Releases (7d)",
+        "value": "0"
+      }
+    },
+    "stat-aeon-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks",
+        "value": "318"
+      }
+    },
+    "stat-aeon-rank": {
+      "type": "Stat",
+      "props": {
+        "label": "Rank by 7d Delta",
+        "value": "#9/9"
+      }
+    },
+    "sep6": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sep7": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-digest": {
+      "type": "Link",
+      "props": {
+        "label": "Full digest: articles/ai-framework-watch-2026-11-30.md",
+        "href": "articles/ai-framework-watch-2026-11-30.md"
+      }
+    }
+  }
+}

@@ -1,17 +1,25 @@
-*AI Framework Watch — 2026-11-09*
+*AI Framework Watch — 2026-11-30*
 
 RELEASE WEEK: 4 frameworks shipped — langgraph, crewai, mastra, pydantic-ai
 
-Tracked 9/9 frameworks · 15 releases (7d) · 0 breaking flag(s)
-_First run — COLD START. Momentum baselines set; deltas begin next week._
+⚠️ microsoft/autogen is now ARCHIVED — active development ended. Last release: python-v0.7.5 (Sep 2025).
 
-*Top releases (7d)*
-• langchain-ai/langgraph — 5 releases: 1.2.20 + sdk/cli bumps (heavy patch cadence)
-• crewAIInc/crewAI — 5 releases: 1.15.35 → 1.15.39 (daily shipping)
-• pydantic/pydantic-ai — 3 releases: v2.66.0 + v1.107.10 (dual v1/v2 track active)
-• mastra-ai/mastra — 2 releases: @mastra/core@1.82.0
+Tracked 9/9 frameworks · 7 releases (7d) · 0 breaking flag(s)
+
+*Top movers (21d Δ — baseline from 2026-11-09)*
+• langchain-ai/langgraph — ★ 45.6k (+929 · +2.1%)
+• crewAIInc/crewAI — ★ 61.4k (+703 · +1.2%)
+• mastra-ai/mastra — ★ 29.9k (+487 · +1.7%)
+• pydantic/pydantic-ai — ★ 21.5k (+362 · +1.7%)
+• stanfordnlp/dspy — ★ 39.3k (+332 · +0.9%)
+
+*Releases worth reading*
+• pydantic/pydantic-ai v2.77.0–v2.74.0 — 4 releases in 4 days (daily cadence)
+• langchain-ai/langgraph cli==0.4.44 — incremental CLI update
+• mastra-ai/mastra @mastra/core@1.86.0 — weekly cadence continues
+• crewAIInc/crewAI 1.15.45 — patch release
 
 *Anchor (aeon)*
-★ 789 (+— this week) · 0 releases (7d) · 9/9 by 7d delta (cold start)
+★ 801 (+12 · 21d) · 0 releases (7d) · 318 forks · #9/9 by 7d delta
 
-Full digest: articles/ai-framework-watch-2026-11-09.md
+Full digest: articles/ai-framework-watch-2026-11-30.md
