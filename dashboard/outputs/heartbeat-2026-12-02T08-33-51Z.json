@@ -1,0 +1,184 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat Status"
+      },
+      "children": [
+        "alert-degraded",
+        "sep1",
+        "heading-status",
+        "stack-metrics",
+        "sep2",
+        "heading-skills",
+        "stack-skills",
+        "sep3",
+        "heading-issues",
+        "stack-issues",
+        "sep4",
+        "text-action"
+      ]
+    },
+    "alert-degraded": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 DEGRADED",
+        "message": "Heartbeat self-check BREACHED ~47h (first slot to land since 11-30; 5 slots dropped 11-30 14:00→12-01 20:00)"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-status": {
+      "type": "Heading",
+      "props": {
+        "text": "Current Status",
+        "level": "h2"
+      }
+    },
+    "stack-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stat-breach",
+        "text-scheduler",
+        "stat-fork"
+      ]
+    },
+    "stat-breach": {
+      "type": "Stat",
+      "props": {
+        "label": "Heartbeat Breach Duration",
+        "value": "~47 hours"
+      }
+    },
+    "text-scheduler": {
+      "type": "Text",
+      "props": {
+        "text": "Scheduler near-wide daily quiet since 11-30 — only api-health-probe dispatched"
+      }
+    },
+    "stat-fork": {
+      "type": "Stat",
+      "props": {
+        "label": "fork-cohort Status",
+        "value": "🕸 STUCK ~38 days"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-skills": {
+      "type": "Heading",
+      "props": {
+        "text": "Breaching Skills",
+        "level": "h2"
+      }
+    },
+    "stack-skills": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "skill-fleet",
+        "skill-fork",
+        "skill-health",
+        "skill-freshness"
+      ]
+    },
+    "skill-fleet": {
+      "type": "Badge",
+      "props": {
+        "text": "fleet-scorecard: ~91h breaching",
+        "variant": "destructive"
+      }
+    },
+    "skill-fork": {
+      "type": "Badge",
+      "props": {
+        "text": "fork-first-run-alert: ~83h breaching",
+        "variant": "destructive"
+      }
+    },
+    "skill-health": {
+      "type": "Badge",
+      "props": {
+        "text": "skill-health: ~62h breaching",
+        "variant": "destructive"
+      }
+    },
+    "skill-freshness": {
+      "type": "Badge",
+      "props": {
+        "text": "skill-freshness: ~47h breaching",
+        "variant": "destructive"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-issues": {
+      "type": "Heading",
+      "props": {
+        "text": "Issues",
+        "level": "h2"
+      }
+    },
+    "stack-issues": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-issue",
+        "text-repair"
+      ]
+    },
+    "badge-issue": {
+      "type": "Badge",
+      "props": {
+        "text": "ISS-011 escalated (high)",
+        "variant": "destructive"
+      }
+    },
+    "text-repair": {
+      "type": "Text",
+      "props": {
+        "text": "skill-repair disabled"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Action Required",
+        "message": "Durable offset-cron / external workflow_dispatch backstop remains operator-action-required"
+      }
+    }
+  }
+}
