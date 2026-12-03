@@ -1,17 +1,20 @@
+Probe complete. Here's the outcome.
+
 ## Summary
 
-Executed `skills/api-health-probe/SKILL.md` against the curated registry (25 active hosts).
+Ran **api-health-probe** across the full registry (no `${var}` filter).
 
-**Result: NOOP — all 25 hosts steady UP, no state transitions, no notification sent** (per the skill's rule: only transitions and first-ever-DOWN are notable).
+**Result: NOOP — all 25 active hosts steady UP, no transitions, no notification sent** (per the skill's rule: don't notify on steady-state runs).
 
-**Probe findings:**
-- 24/25 hosts returned 2xx/3xx within the 3s threshold (slowest: `api.openalex.org` at 1.57s — still UP, under the SLOW bar).
-- `hn.algolia.com` curl timed out (exit 28, 0 bytes — a connection failure, not a real HTTP error). Per the sandbox-fallback rule, I retried via WebFetch, which returned a valid JSON `hits` array → classified **UP**. No transition.
-
-**Reconciliation:** Nothing transitioned to DOWN, so no issues filed. The one open issue (ISS-011) is a scheduler-dispatch problem, not an API-host outage — left untouched.
+- **Probed:** 25 active registry hosts via `curl` (2xx/3xx within 8s each).
+- **One borderline:** `api.dexscreener.com` first read 3.296s (SLOW threshold), but an immediate recheck returned 200 in 0.030s — transient first-hit jitter, classified **UP**. No transition.
+- **Previous state:** all 25 were UP since the 2026-10-26 seed → no UP/DOWN/SLOW transitions this run.
+- **Issues:** No host transitioned to/from DOWN, so no reconciliation with `memory/issues/`. The only open issue (ISS-011) is a GitHub Actions scheduler gap, not an API host — untouched.
 
 **Files modified:**
-- `memory/api-health/state.json` — refreshed `last_run_at` to `2026-12-01T11:01:25Z` and updated per-host `http_code`/`time_total`; all `status` remain UP, `since` timestamps unchanged (no transitions).
-- `memory/logs/2026-12-01.md` — created with the `API_PROBE_NOOP — 25 hosts, all steady UP` entry.
+- `memory/api-health/state.json` — refreshed timings + `last_run_at` 2026-12-03T10:31:18Z (all `since` unchanged, no transitions).
+- `memory/logs/2026-12-03.md` — created with the `API_PROBE_NOOP — 25 hosts, all steady` log entry.
 
-**Follow-up:** None required. (Standing operator item, unchanged: the registry's "Excluded" hosts — `eth.llamarpc.com`, `mainnet.base.org`, `www.reddit.com`, `api.semanticscholar.org` — still need better probe URLs/headers to be re-enabled, and the seed list remains open for operator curation.)
+**Follow-up / cleanup needed:**
+- Two scratch files I created during the run remain in the repo root — `.probe-hosts.txt` and `.probe-run.sh`. `rm` needs approval in this working dir; please approve their removal, or I can retry the delete.
+- (Standing operator item, unchanged) Registry still carries the 2026-10-26 "please curate" note and an Excluded section (JSON-RPC/UA/key-gated hosts) awaiting better probes.
