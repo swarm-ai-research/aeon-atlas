@@ -1,0 +1,234 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat Status"
+      },
+      "children": [
+        "alert-status",
+        "sep1",
+        "timeline-section",
+        "sep2",
+        "services-section",
+        "sep3",
+        "fork-cohort-section",
+        "sep4",
+        "issue-section"
+      ]
+    },
+    "alert-status": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 DEGRADED",
+        "message": "Heartbeat self-check breached ~55 hours"
+      }
+    },
+    "sep1": {
+      "type": "Separator"
+    },
+    "timeline-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "timeline-heading",
+        "timeline-item1",
+        "timeline-item2",
+        "timeline-item3"
+      ]
+    },
+    "timeline-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Timeline",
+        "level": "h3"
+      }
+    },
+    "timeline-item1": {
+      "type": "Text",
+      "props": {
+        "text": "12-02 recovery was a single slot that collapsed",
+        "variant": "body"
+      }
+    },
+    "timeline-item2": {
+      "type": "Text",
+      "props": {
+        "text": "7 heartbeat slots dropped since (12-02 14:00 → 12-04 14:00)",
+        "variant": "body"
+      }
+    },
+    "timeline-item3": {
+      "type": "Text",
+      "props": {
+        "text": "Full 12-03 blackout",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator"
+    },
+    "services-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "services-heading",
+        "scheduler-status",
+        "services-grid"
+      ]
+    },
+    "services-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Scheduler Status",
+        "level": "h3"
+      }
+    },
+    "scheduler-status": {
+      "type": "Text",
+      "props": {
+        "text": "Near scheduler-wide daily quiet persists — only api-health-probe is healthy",
+        "variant": "lead"
+      }
+    },
+    "services-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-api",
+        "stat-fleet",
+        "stat-fork-alert",
+        "stat-skill-health",
+        "stat-skill-freshness"
+      ]
+    },
+    "stat-api": {
+      "type": "Stat",
+      "props": {
+        "label": "api-health-probe",
+        "value": "~29h",
+        "trend": "up"
+      }
+    },
+    "stat-fleet": {
+      "type": "Stat",
+      "props": {
+        "label": "fleet-scorecard",
+        "value": "~146h",
+        "delta": "breaching",
+        "trend": "down"
+      }
+    },
+    "stat-fork-alert": {
+      "type": "Stat",
+      "props": {
+        "label": "fork-first-run-alert",
+        "value": "~138h",
+        "delta": "breaching",
+        "trend": "down"
+      }
+    },
+    "stat-skill-health": {
+      "type": "Stat",
+      "props": {
+        "label": "skill-health",
+        "value": "~117h",
+        "delta": "breaching",
+        "trend": "down"
+      }
+    },
+    "stat-skill-freshness": {
+      "type": "Stat",
+      "props": {
+        "label": "skill-freshness",
+        "value": "~55h",
+        "delta": "breaching",
+        "trend": "down"
+      }
+    },
+    "sep3": {
+      "type": "Separator"
+    },
+    "fork-cohort-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fork-cohort-heading",
+        "fork-cohort-text"
+      ]
+    },
+    "fork-cohort-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "fork-cohort Status",
+        "level": "h3"
+      }
+    },
+    "fork-cohort-text": {
+      "type": "Text",
+      "props": {
+        "text": "🕸 Stuck ~40 days; next retry Sun 12-06",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator"
+    },
+    "issue-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "issue-heading",
+        "issue-text",
+        "cause-heading",
+        "cause-alert"
+      ]
+    },
+    "issue-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Issue Tracking",
+        "level": "h3"
+      }
+    },
+    "issue-text": {
+      "type": "Text",
+      "props": {
+        "text": "ISS-011: 8th clear→re-dark turn",
+        "variant": "body"
+      }
+    },
+    "cause-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Root Cause & Action Required",
+        "level": "h3"
+      }
+    },
+    "cause-alert": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Native GitHub Actions schedule keeps dropping slots. Solution required: durable offset-cron / external workflow_dispatch backstop (operator-action-required)."
+      }
+    }
+  }
+}
