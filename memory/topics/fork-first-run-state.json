@@ -1,6 +1,6 @@
 {
   "parent_repo": "aeonfun/aeon",
-  "last_run": "2026-11-28",
+  "last_run": "2026-12-05",
   "last_status": "FORK_FIRST_RUN_ALERT_OK",
   "seen": {
     "ufodollar/aeon-ufodollar": {
@@ -277,6 +277,66 @@
       "first_seen_active_at": "2026-11-19",
       "first_seen_active_run_at": "2026-11-19T20:28:13Z",
       "announced_at": "2026-11-19",
+      "stargazers": 0
+    },
+    "resoulboy-dotcom/aeon": {
+      "first_seen_active_at": "2026-12-05",
+      "first_seen_active_run_at": "2026-12-05T20:55:42Z",
+      "announced_at": "2026-12-05",
+      "stargazers": 0
+    },
+    "polo1967/aeon-polo1967": {
+      "first_seen_active_at": "2026-12-05",
+      "first_seen_active_run_at": "2026-12-05T20:51:57Z",
+      "announced_at": "2026-12-05",
+      "stargazers": 0
+    },
+    "basedbuddy/base-watch": {
+      "first_seen_active_at": "2026-12-05",
+      "first_seen_active_run_at": "2026-12-05T20:54:59Z",
+      "announced_at": "2026-12-05",
+      "stargazers": 0
+    },
+    "jukitools/aeon": {
+      "first_seen_active_at": "2026-12-05",
+      "first_seen_active_run_at": "2026-12-05T20:29:39Z",
+      "announced_at": "2026-12-05",
+      "stargazers": 0
+    },
+    "rizkijack/aeon-rizkijack": {
+      "first_seen_active_at": "2026-12-05",
+      "first_seen_active_run_at": "2026-12-05T18:55:46Z",
+      "announced_at": "2026-12-05",
+      "stargazers": 0
+    },
+    "leventcakmak/levobot": {
+      "first_seen_active_at": "2026-12-05",
+      "first_seen_active_run_at": "2026-12-05T20:29:26Z",
+      "announced_at": "2026-12-05",
+      "stargazers": 0
+    },
+    "muhammadbasit-lab/aeon-muhammadbasit-lab": {
+      "first_seen_active_at": "2026-12-05",
+      "first_seen_active_run_at": "2026-12-05T20:53:15Z",
+      "announced_at": "2026-12-05",
+      "stargazers": 0
+    },
+    "tsrywm/aeon-tsrym": {
+      "first_seen_active_at": "2026-12-05",
+      "first_seen_active_run_at": "2026-12-05T20:56:38Z",
+      "announced_at": "2026-12-05",
+      "stargazers": 0
+    },
+    "omerf3450-lab/aeon": {
+      "first_seen_active_at": "2026-12-05",
+      "first_seen_active_run_at": "2026-12-05T17:54:48Z",
+      "announced_at": "2026-12-05",
+      "stargazers": 0
+    },
+    "augustas11/aeon": {
+      "first_seen_active_at": "2026-12-05",
+      "first_seen_active_run_at": "2026-11-29T04:57:44Z",
+      "announced_at": "2026-12-05",
       "stargazers": 0
     }
   }

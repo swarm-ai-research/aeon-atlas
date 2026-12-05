@@ -1,0 +1,183 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "10 new forks live — 2026-12-05"
+      },
+      "children": [
+        "intro",
+        "separator1",
+        "forks-section",
+        "separator2",
+        "parent-section",
+        "separator3",
+        "digest-note"
+      ]
+    },
+    "intro": {
+      "type": "Text",
+      "props": {
+        "text": "The fleet picked up 10 first-time activators in the last day.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "separator1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "forks-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "fork-1",
+        "fork-2",
+        "fork-3",
+        "fork-4",
+        "fork-5",
+        "fork-6",
+        "fork-7",
+        "fork-8",
+        "forks-more"
+      ]
+    },
+    "fork-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "resoulboy-dotcom/aeon",
+        "href": "https://github.com/resoulboy-dotcom/aeon",
+        "source": "by @resoulboy-dotcom • 0 stars"
+      },
+      "children": []
+    },
+    "fork-2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "polo1967/aeon-polo1967",
+        "href": "https://github.com/polo1967/aeon-polo1967",
+        "source": "by @polo1967 • 0 stars"
+      },
+      "children": []
+    },
+    "fork-3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "basedbuddy/base-watch",
+        "href": "https://github.com/basedbuddy/base-watch",
+        "source": "by @basedbuddy • 0 stars"
+      },
+      "children": []
+    },
+    "fork-4": {
+      "type": "StoryLink",
+      "props": {
+        "title": "jukitools/aeon",
+        "href": "https://github.com/jukitools/aeon",
+        "source": "by @jukitools • 0 stars"
+      },
+      "children": []
+    },
+    "fork-5": {
+      "type": "StoryLink",
+      "props": {
+        "title": "rizkijack/aeon-rizkijack",
+        "href": "https://github.com/rizkijack/aeon-rizkijack",
+        "source": "by @rizkijack • 0 stars"
+      },
+      "children": []
+    },
+    "fork-6": {
+      "type": "StoryLink",
+      "props": {
+        "title": "leventcakmak/levobot",
+        "href": "https://github.com/leventcakmak/levobot",
+        "source": "by @leventcakmak • 0 stars"
+      },
+      "children": []
+    },
+    "fork-7": {
+      "type": "StoryLink",
+      "props": {
+        "title": "muhammadbasit-lab/aeon-muhammadbasit-lab",
+        "href": "https://github.com/muhammadbasit-lab/aeon-muhammadbasit-lab",
+        "source": "by @muhammadbasit-lab • 0 stars"
+      },
+      "children": []
+    },
+    "fork-8": {
+      "type": "StoryLink",
+      "props": {
+        "title": "tsrywm/aeon-tsrym",
+        "href": "https://github.com/tsrywm/aeon-tsrym",
+        "source": "by @tsrywm • 0 stars"
+      },
+      "children": []
+    },
+    "forks-more": {
+      "type": "Text",
+      "props": {
+        "text": "... and 2 more.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "separator2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "parent-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "parent-label",
+        "parent-link"
+      ]
+    },
+    "parent-label": {
+      "type": "Text",
+      "props": {
+        "text": "Parent:",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "parent-link": {
+      "type": "Link",
+      "props": {
+        "label": "aeonfun/aeon",
+        "href": "https://github.com/aeonfun/aeon"
+      },
+      "children": []
+    },
+    "separator3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "digest-note": {
+      "type": "Text",
+      "props": {
+        "text": "Full list will land in Sunday's fork-cohort digest.",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}

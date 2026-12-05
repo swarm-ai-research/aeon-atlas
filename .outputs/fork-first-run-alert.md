@@ -1,10 +1,16 @@
-*New fork live — 2026-11-28 — ufodollar/aeon-ufodollar*
+*10 new forks live — 2026-12-05*
 
-@ufodollar just ran their first workflow on Aeon. Welcome to the running fleet.
+The fleet picked up 10 first-time activators in the last day.
 
-Stars: 0
-First run: skill: heartbeat
-When: ~1h ago
+- @resoulboy-dotcom — resoulboy-dotcom/aeon (0 stars)
+- @polo1967 — polo1967/aeon-polo1967 (0 stars)
+- @basedbuddy — basedbuddy/base-watch (0 stars)
+- @jukitools — jukitools/aeon (0 stars)
+- @rizkijack — rizkijack/aeon-rizkijack (0 stars)
+- @leventcakmak — leventcakmak/levobot (0 stars)
+- @muhammadbasit-lab — muhammadbasit-lab/aeon-muhammadbasit-lab (0 stars)
+- @tsrywm — tsrywm/aeon-tsrym (0 stars)
+... and 2 more.
 
-Fork: https://github.com/ufodollar/aeon-ufodollar
-Run: https://github.com/ufodollar/aeon-ufodollar/actions/runs/46183622882
+Parent: aeonfun/aeon
+Full list will land in Sunday's fork-cohort digest.
