@@ -1,0 +1,192 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Health — 2026-12-06"
+      },
+      "children": [
+        "health-status",
+        "sep1",
+        "stuck-section",
+        "sep2",
+        "fleet-status",
+        "sep3",
+        "issues-summary"
+      ]
+    },
+    "health-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "health-badge",
+        "health-metric"
+      ]
+    },
+    "health-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "HEALTH: OK",
+        "variant": "default"
+      }
+    },
+    "health-metric": {
+      "type": "Text",
+      "props": {
+        "text": "25/26 skills telemetry-healthy (success_rate ≥ 0.92, 0 consecutive failures)",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stuck-section": {
+      "type": "Alert",
+      "props": {
+        "title": "STUCK (1)",
+        "message": "fork-cohort — 'dispatched' with no outcome ~41.9 days. Heartbeat P0, un-stick retry tonight 19:00 UTC",
+        "type": "warning"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "fleet-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "fleet-heading",
+        "fleet-alert",
+        "fleet-details"
+      ]
+    },
+    "fleet-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Fleet Status",
+        "level": "h3"
+      }
+    },
+    "fleet-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Overall Fleet",
+        "message": "DEGRADED per heartbeat/ISS-011 — native GitHub Actions schedule dispatch gap",
+        "type": "error"
+      }
+    },
+    "fleet-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "detail1",
+        "detail2",
+        "detail3"
+      ]
+    },
+    "detail1": {
+      "type": "Text",
+      "props": {
+        "text": "Missed dispatches are invisible to success-rate telemetry and don't trip skill-health's classification",
+        "variant": "caption"
+      }
+    },
+    "detail2": {
+      "type": "Text",
+      "props": {
+        "text": "4 dailies currently dark but all last_status=success:",
+        "variant": "caption"
+      }
+    },
+    "detail3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "dark-skill1",
+        "dark-skill2",
+        "dark-skill3",
+        "dark-skill4"
+      ]
+    },
+    "dark-skill1": {
+      "type": "Badge",
+      "props": {
+        "text": "fleet-scorecard",
+        "variant": "outline"
+      }
+    },
+    "dark-skill2": {
+      "type": "Badge",
+      "props": {
+        "text": "skill-health",
+        "variant": "outline"
+      }
+    },
+    "dark-skill3": {
+      "type": "Badge",
+      "props": {
+        "text": "skill-freshness",
+        "variant": "outline"
+      }
+    },
+    "dark-skill4": {
+      "type": "Badge",
+      "props": {
+        "text": "api-health-probe",
+        "variant": "outline"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "issues-summary": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "open-issues",
+        "resolved-issues"
+      ]
+    },
+    "open-issues": {
+      "type": "Stat",
+      "props": {
+        "label": "Open Issues",
+        "value": "1",
+        "delta": "ISS-011 high"
+      }
+    },
+    "resolved-issues": {
+      "type": "Stat",
+      "props": {
+        "label": "Resolved This Run",
+        "value": "0"
+      }
+    }
+  }
+}

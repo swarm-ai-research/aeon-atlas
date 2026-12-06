@@ -1,9 +1,8 @@
-*Skill Health — 2026-11-29*
-HEALTH: OK — 25/26 skills healthy
+*Skill Health — 2026-12-06*
+HEALTH: OK — 25/26 skills telemetry-healthy (success_rate >= 0.92, 0 consecutive failures)
 
-All telemetry-bearing skills green (SR ≥ 0.92, 0 consecutive failures, no failed/degraded/flapping). follow-up-patrol cleared its prior NO-DATA (first run 11-24).
+🕸 STUCK (1): fork-cohort — 'dispatched' with no outcome ~41.9d → heartbeat P0, un-stick retry tonight 19:00 UTC
 
-🕸 fork-cohort STUCK ~35d (dispatched 10-25, no outcome) — next retry tonight 19:00 UTC; outside skill-health CRITICAL rule, tracked under heartbeat.
+Note: fleet Overall is 🔴 DEGRADED per heartbeat/ISS-011 — a native GitHub Actions schedule: dispatch gap. Missed *dispatches* are invisible to success-rate telemetry, so they don't trip skill-health's classification. 4 dailies currently dark but all last_status=success (fleet-scorecard, skill-health, skill-freshness, api-health-probe).
 
-Open issues: 1 (ISS-011 scheduler gap, high) · Filed: 0 · Resolved: 0
-(skill-runs API gated → cron-state-only partial run)
+Open issues: 1 (ISS-011 high) · Resolved this run: 0
