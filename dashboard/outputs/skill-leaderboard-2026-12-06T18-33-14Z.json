@@ -1,0 +1,134 @@
+{
+  "root": "card_root",
+  "state": {},
+  "elements": {
+    "card_root": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Leaderboard 2026-12-06",
+        "description": "28 configured forks of 67 active"
+      },
+      "children": [
+        "main_stack"
+      ]
+    },
+    "main_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "highlight_section",
+        "separator1",
+        "rankings_section"
+      ]
+    },
+    "highlight_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "create_skill_stat",
+        "movement_text"
+      ]
+    },
+    "create_skill_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "create-skill",
+        "value": "Rank 11",
+        "delta": "+9 positions",
+        "trend": "up"
+      }
+    },
+    "movement_text": {
+      "type": "Text",
+      "props": {
+        "text": "Jumped from rank 20 this week",
+        "variant": "caption"
+      }
+    },
+    "separator1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "rankings_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top_heading",
+        "top_table",
+        "separator2",
+        "config_note"
+      ]
+    },
+    "top_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top 5 Skills",
+        "level": "h3"
+      }
+    },
+    "top_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Skill",
+          "Forks",
+          "Adoption %"
+        ],
+        "rows": [
+          [
+            "1",
+            "aeon-update (fork-only)",
+            "6",
+            "21.4%"
+          ],
+          [
+            "2",
+            "auto-merge",
+            "5",
+            "17.9%"
+          ],
+          [
+            "3",
+            "narrative-tracker",
+            "5",
+            "17.9%"
+          ],
+          [
+            "4",
+            "token-pick",
+            "5",
+            "17.9%"
+          ],
+          [
+            "5",
+            "github-monitor",
+            "4",
+            "14.3%"
+          ]
+        ]
+      }
+    },
+    "separator2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "config_note": {
+      "type": "Alert",
+      "props": {
+        "title": "Fork Configuration Match",
+        "message": "2 forks override deploy-uni-hook to claude-opus-5-5",
+        "type": "info"
+      }
+    }
+  }
+}

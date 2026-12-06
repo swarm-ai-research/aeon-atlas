@@ -397,4 +397,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-04,heartbeat,claude-opus-4-8,30,24844,947064,84068
 2026-12-05,fork-first-run-alert,claude-sonnet-4-6,15,5096,509834,29689
 2026-12-06,skill-freshness,claude-sonnet-4-6,16,24553,832180,65675
-2026-12-06,skill-health,claude-opus-4-8,22,16153,679217,83729
+2026-12-06,skill-leaderboard,claude-sonnet-4-6,22,34170,1241333,74192
