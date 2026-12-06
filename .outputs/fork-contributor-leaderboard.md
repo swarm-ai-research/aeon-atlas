@@ -1,15 +1,15 @@
-*Fork Contributor Leaderboard — 2026-11-29*
+*Fork Contributor Leaderboard — 2026-12-06*
 
-danbuildss arrives at #6 this week — two merged PRs (Orric Pack + three-part installer fix) on a first appearance in the top 20. That installer fix closes real gaps in the trust chain for community skill distribution.
+yusasecurity landed 7 merged PRs in 7 days (reverse-shell detection, SARIF output, persistence backdoors) and jumped from rank 4 to rank 2 with a score of 168.
 
 Top 5:
-1. @Svector-anu — score 899 (85 merged PRs, 8 open)
-2. @sentinelhood — score 125 (10 merged PRs)
-3. @NurstarK — score 108 (8 merged PRs, 1 open)
-4. @yusasecurity — score 95 (7 merged PRs — security hardening campaign)
+1. @Svector-anu — score 875 (85 merged PRs, 0 reviews)
+2. @yusasecurity — score 168 (14 merged PRs, 1 open)
+3. @NurstarK — score 105 (8 merged PRs)
+4. @sentinelhood — score 100 (10 merged PRs)
 5. @alexverify — score 85 (6 merged PRs)
 
 First PRs this week: none
-Top reviewer: none (0 review comments this period)
+Top reviewer: none (0 comments)
 
-Full leaderboard: https://github.com/aeonframework/aeon-atlas/blob/main/articles/fork-contributor-leaderboard-2026-11-29.md
+Full leaderboard: https://github.com/aeon-atlas/aeon-atlas/blob/main/articles/fork-contributor-leaderboard-2026-12-06.md

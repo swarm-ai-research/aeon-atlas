@@ -1,0 +1,139 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Fork Contributor Leaderboard — 2026-12-06"
+      },
+      "children": [
+        "heading-main",
+        "separator-1",
+        "stat-yusa",
+        "text-prs",
+        "separator-2",
+        "heading-top5",
+        "table-top5",
+        "separator-3",
+        "text-first-prs",
+        "text-top-reviewer",
+        "separator-4",
+        "link-full-leaderboard"
+      ]
+    },
+    "heading-main": {
+      "type": "Heading",
+      "props": {
+        "text": "yusasecurity Climbs to Rank 2",
+        "level": "h2"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "stat-yusa": {
+      "type": "Stat",
+      "props": {
+        "label": "yusasecurity Score",
+        "value": "168",
+        "trend": "up",
+        "delta": "+2 ranks (4→2)"
+      }
+    },
+    "text-prs": {
+      "type": "Text",
+      "props": {
+        "text": "7 merged PRs in 7 days: reverse-shell detection, SARIF output, persistence backdoors; 1 open PR"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading-top5": {
+      "type": "Heading",
+      "props": {
+        "text": "Top 5 Contributors",
+        "level": "h3"
+      }
+    },
+    "table-top5": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Contributor",
+          "Score",
+          "Merged PRs",
+          "Details"
+        ],
+        "rows": [
+          [
+            "1",
+            "@Svector-anu",
+            "875",
+            "85",
+            "0 reviews"
+          ],
+          [
+            "2",
+            "@yusasecurity",
+            "168",
+            "14",
+            "1 open"
+          ],
+          [
+            "3",
+            "@NurstarK",
+            "105",
+            "8",
+            "—"
+          ],
+          [
+            "4",
+            "@sentinelhood",
+            "100",
+            "10",
+            "—"
+          ],
+          [
+            "5",
+            "@alexverify",
+            "85",
+            "6",
+            "—"
+          ]
+        ]
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "text-first-prs": {
+      "type": "Text",
+      "props": {
+        "text": "First PRs this week: none"
+      }
+    },
+    "text-top-reviewer": {
+      "type": "Text",
+      "props": {
+        "text": "Top reviewer: none (0 comments)"
+      }
+    },
+    "separator-4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "link-full-leaderboard": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full leaderboard",
+        "href": "https://github.com/aeon-atlas/aeon-atlas/blob/main/articles/fork-contributor-leaderboard-2026-12-06.md"
+      }
+    }
+  }
+}
