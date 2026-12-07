@@ -398,3 +398,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-05,fork-first-run-alert,claude-sonnet-4-6,15,5096,509834,29689
 2026-12-06,skill-freshness,claude-sonnet-4-6,16,24553,832180,65675
 2026-12-06,fork-contributor-leaderboard,claude-sonnet-4-6,50,76803,3676664,118310
+2026-12-07,fork-first-run-alert,claude-sonnet-4-6,27,14906,1345930,64144

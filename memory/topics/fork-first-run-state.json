@@ -1,8 +1,20 @@
 {
   "parent_repo": "aeonfun/aeon",
-  "last_run": "2026-12-05",
+  "last_run": "2026-12-07",
   "last_status": "FORK_FIRST_RUN_ALERT_OK",
   "seen": {
+    "6666hz01/aeon-6666hz01": {
+      "first_seen_active_at": "2026-12-07",
+      "first_seen_active_run_at": "2026-12-07T18:06:50Z",
+      "announced_at": "2026-12-07",
+      "stargazers": 0
+    },
+    "zonahbear/aeon-zonahbear": {
+      "first_seen_active_at": "2026-12-07",
+      "first_seen_active_run_at": "2026-12-07T16:19:17Z",
+      "announced_at": "2026-12-07",
+      "stargazers": 0
+    },
     "ufodollar/aeon-ufodollar": {
       "first_seen_active_at": "2026-11-28",
       "first_seen_active_run_at": "2026-11-28T19:55:30Z",

@@ -1,0 +1,87 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "New fork live — 2026-12-07 — zonahbear/aeon-zonahbear",
+        "description": "@zonahbear just ran their first workflow on Aeon. Welcome to the running fleet."
+      },
+      "children": [
+        "stat_stars",
+        "sep1",
+        "metadata_stack",
+        "sep2",
+        "links_stack"
+      ]
+    },
+    "stat_stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "0"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "metadata_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text_first_run",
+        "text_when"
+      ]
+    },
+    "text_first_run": {
+      "type": "Text",
+      "props": {
+        "text": "First run: skill: heartbeat"
+      }
+    },
+    "text_when": {
+      "type": "Text",
+      "props": {
+        "text": "When: ~5h ago"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "links_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "link_fork",
+        "link_run"
+      ]
+    },
+    "link_fork": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Fork",
+        "href": "https://github.com/zonahbear/aeon-zonahbear"
+      }
+    },
+    "link_run": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Run",
+        "href": "https://github.com/zonahbear/aeon-zonahbear/actions/runs/47864748523"
+      }
+    }
+  }
+}
