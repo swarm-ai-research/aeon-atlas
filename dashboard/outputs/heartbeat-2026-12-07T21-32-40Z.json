@@ -1,0 +1,281 @@
+{
+  "root": "card-heartbeat",
+  "state": {},
+  "elements": {
+    "card-heartbeat": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat — System Health Monitor"
+      },
+      "children": [
+        "alert-main",
+        "sep-1",
+        "section-status",
+        "sep-2",
+        "section-fork",
+        "sep-3",
+        "section-dailies",
+        "sep-4",
+        "section-selfcheck",
+        "sep-5",
+        "section-health",
+        "sep-6",
+        "section-action"
+      ]
+    },
+    "alert-main": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 DEGRADED",
+        "message": "Scheduler quiet window re-darkened (ISS-011). The 12-06 partial recovery collapsed: heartbeat dropped 4 slots and scheduler fully quiet ~27h since 12-06 18:13 cycle."
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-status",
+        "stat-slots",
+        "stat-quiet-duration"
+      ]
+    },
+    "heading-status": {
+      "type": "Heading",
+      "props": {
+        "text": "Heartbeat Status",
+        "level": "h3"
+      }
+    },
+    "stat-slots": {
+      "type": "Stat",
+      "props": {
+        "label": "Slots Dropped",
+        "value": "4",
+        "trend": "down"
+      }
+    },
+    "stat-quiet-duration": {
+      "type": "Stat",
+      "props": {
+        "label": "Scheduler Quiet Duration",
+        "value": "~27 hours",
+        "delta": "Since 2026-12-06 18:13"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-fork": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-fork",
+        "badge-fork-stuck",
+        "stat-fork-duration",
+        "text-fork-retry"
+      ]
+    },
+    "heading-fork": {
+      "type": "Heading",
+      "props": {
+        "text": "fork-cohort",
+        "level": "h3"
+      }
+    },
+    "badge-fork-stuck": {
+      "type": "Badge",
+      "props": {
+        "text": "🕸 STUCK",
+        "variant": "destructive"
+      }
+    },
+    "stat-fork-duration": {
+      "type": "Stat",
+      "props": {
+        "label": "Duration Stuck",
+        "value": "~43 days"
+      }
+    },
+    "text-fork-retry": {
+      "type": "Text",
+      "props": {
+        "text": "12-06 19:00 un-stick retry was missed. Next attempt: Sunday 2026-12-14.",
+        "variant": "body"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-dailies": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-dailies",
+        "table-dailies"
+      ]
+    },
+    "heading-dailies": {
+      "type": "Heading",
+      "props": {
+        "text": "Daily Skills Dark",
+        "level": "h3"
+      }
+    },
+    "table-dailies": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Skill",
+          "Duration Dark"
+        ],
+        "rows": [
+          [
+            "fleet-scorecard",
+            "~9.3 days (worst)"
+          ],
+          [
+            "api-health-probe",
+            "~4.5 days"
+          ],
+          [
+            "fork-first-run-alert",
+            "~48.5 hours"
+          ]
+        ]
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-selfcheck": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-selfcheck",
+        "stat-selfcheck"
+      ]
+    },
+    "heading-selfcheck": {
+      "type": "Heading",
+      "props": {
+        "text": "Self-Check",
+        "level": "h3"
+      }
+    },
+    "stat-selfcheck": {
+      "type": "Stat",
+      "props": {
+        "label": "Last Check",
+        "value": "~35.7 hours ago",
+        "delta": "Just under 36h threshold"
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-health": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-health",
+        "badge-no-failures",
+        "badge-no-urgent-issues"
+      ]
+    },
+    "heading-health": {
+      "type": "Heading",
+      "props": {
+        "text": "Overall Health",
+        "level": "h3"
+      }
+    },
+    "badge-no-failures": {
+      "type": "Badge",
+      "props": {
+        "text": "No failed/chronic skills",
+        "variant": "secondary"
+      }
+    },
+    "badge-no-urgent-issues": {
+      "type": "Badge",
+      "props": {
+        "text": "No urgent GitHub issues",
+        "variant": "secondary"
+      }
+    },
+    "sep-6": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-action": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-action",
+        "text-root-cause",
+        "alert-action"
+      ]
+    },
+    "heading-action": {
+      "type": "Heading",
+      "props": {
+        "text": "Root Cause & Action Required",
+        "level": "h3"
+      }
+    },
+    "text-root-cause": {
+      "type": "Text",
+      "props": {
+        "text": "Root cause unchanged: GitHub Actions native schedule drops slots.",
+        "variant": "body"
+      }
+    },
+    "alert-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Operator Action Needed",
+        "message": "Implement durable offset-cron / external dispatch backstop to prevent scheduler slot drops."
+      }
+    }
+  }
+}
