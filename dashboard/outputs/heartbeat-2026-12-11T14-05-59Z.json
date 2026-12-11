@@ -1,0 +1,241 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "heartbeat — Scheduler Degradation"
+      },
+      "children": [
+        "main-alert",
+        "sep1",
+        "overview",
+        "sep2",
+        "dailies",
+        "sep3",
+        "fork",
+        "sep4",
+        "action"
+      ]
+    },
+    "main-alert": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 DEGRADED — Scheduler Quiet Window (ISS-011)",
+        "message": "11th re-dark turn, largest blackout yet"
+      }
+    },
+    "sep1": {
+      "type": "Separator"
+    },
+    "overview": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "overview-heading",
+        "breach",
+        "blackout-slots",
+        "quiet-window",
+        "last-dispatch"
+      ]
+    },
+    "overview-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Blackout Timeline",
+        "level": "h3"
+      }
+    },
+    "breach": {
+      "type": "Stat",
+      "props": {
+        "label": "Self-Check Breach Duration",
+        "value": "~88.5h (~3.7 days)",
+        "trend": "down"
+      }
+    },
+    "blackout-slots": {
+      "type": "Text",
+      "props": {
+        "text": "Full blackout: 10 heartbeat slots dropped (12-08 → 12-11)",
+        "variant": "body"
+      }
+    },
+    "quiet-window": {
+      "type": "Stat",
+      "props": {
+        "label": "Scheduler Quiet Window",
+        "value": "~66.5h",
+        "trend": "down"
+      }
+    },
+    "last-dispatch": {
+      "type": "Text",
+      "props": {
+        "text": "Last dispatch: skill-health on 12-08 at 19:28",
+        "variant": "caption"
+      }
+    },
+    "sep2": {
+      "type": "Separator"
+    },
+    "dailies": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "dailies-heading",
+        "dailies-grid",
+        "dailies-note"
+      ]
+    },
+    "dailies-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "All 5 Dailies Dark",
+        "level": "h3"
+      }
+    },
+    "dailies-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "daily1",
+        "daily2",
+        "daily3",
+        "daily4",
+        "daily5"
+      ]
+    },
+    "daily1": {
+      "type": "Stat",
+      "props": {
+        "label": "fleet-scorecard",
+        "value": "~13d",
+        "trend": "down"
+      }
+    },
+    "daily2": {
+      "type": "Stat",
+      "props": {
+        "label": "api-health-probe",
+        "value": "~8.1d",
+        "trend": "down"
+      }
+    },
+    "daily3": {
+      "type": "Stat",
+      "props": {
+        "label": "skill-freshness",
+        "value": "~5.2d",
+        "trend": "down"
+      }
+    },
+    "daily4": {
+      "type": "Stat",
+      "props": {
+        "label": "fork-first-run-alert",
+        "value": "~3.7d",
+        "trend": "down"
+      }
+    },
+    "daily5": {
+      "type": "Stat",
+      "props": {
+        "label": "skill-health",
+        "value": "~2.8d",
+        "trend": "down"
+      }
+    },
+    "dailies-note": {
+      "type": "Text",
+      "props": {
+        "text": "fleet-scorecard is dominant",
+        "variant": "caption"
+      }
+    },
+    "sep3": {
+      "type": "Separator"
+    },
+    "fork": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "fork-heading",
+        "fork-status",
+        "fork-retry"
+      ]
+    },
+    "fork-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "fork-cohort Status",
+        "level": "h3"
+      }
+    },
+    "fork-status": {
+      "type": "Stat",
+      "props": {
+        "label": "Status",
+        "value": "🕸 STUCK ~46.7d",
+        "trend": "down"
+      }
+    },
+    "fork-retry": {
+      "type": "Text",
+      "props": {
+        "text": "Next retry: Sunday 12-14 at 19:00",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator"
+    },
+    "action": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "action-heading",
+        "first-heartbeat",
+        "action-required"
+      ]
+    },
+    "action-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Status & Action Required",
+        "level": "h3"
+      }
+    },
+    "first-heartbeat": {
+      "type": "Text",
+      "props": {
+        "text": "This 14:00 run is the first heartbeat since 12-07",
+        "variant": "lead"
+      }
+    },
+    "action-required": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Durable offset-cron / external-dispatch backstop still needs operator action"
+      }
+    }
+  }
+}
