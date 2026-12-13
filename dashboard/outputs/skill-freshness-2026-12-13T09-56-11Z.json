@@ -1,0 +1,136 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Freshness — 2026-12-13"
+      },
+      "children": [
+        "alert-status",
+        "sep1",
+        "section-worst",
+        "sep2",
+        "section-action",
+        "sep3",
+        "link-full"
+      ]
+    },
+    "alert-status": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 FRESHNESS_STALE",
+        "message": "4 of 25 deps flagged across 2 of 26 enabled consumers (7-day re-emit)"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-worst": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-worst",
+        "table-worst"
+      ]
+    },
+    "heading-worst": {
+      "type": "Heading",
+      "props": {
+        "text": "Worst",
+        "level": "h3"
+      }
+    },
+    "table-worst": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Dependency Path",
+          "Consumer",
+          "Missing Duration",
+          "Class"
+        ],
+        "rows": [
+          [
+            "articles/fork-cohort-*.md",
+            "fleet-state",
+            "43d",
+            "articles/weekly"
+          ],
+          [
+            "articles/fork-release-*.md",
+            "fleet-state",
+            "43d",
+            "articles/weekly"
+          ],
+          [
+            "articles/fork-cohort-*.md",
+            "contributor-spotlight",
+            "41d",
+            "articles/weekly"
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-action": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-action",
+        "text-action",
+        "text-nextretry"
+      ]
+    },
+    "heading-action": {
+      "type": "Heading",
+      "props": {
+        "text": "Action",
+        "level": "h3"
+      }
+    },
+    "text-action": {
+      "type": "Text",
+      "props": {
+        "text": "Unblock fork-cohort (ISS-011, stuck ~46d). All 4 flags resolve automatically when fork-cohort completes a run."
+      }
+    },
+    "text-nextretry": {
+      "type": "Text",
+      "props": {
+        "text": "Next retry: 2026-12-14 19:00 UTC",
+        "variant": "caption"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-full": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Report",
+        "href": "articles/skill-freshness-2026-12-13.md",
+        "source": "skill-freshness"
+      }
+    }
+  }
+}

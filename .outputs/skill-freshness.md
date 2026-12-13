@@ -1,12 +1,10 @@
-## Summary
+*Skill Freshness — 2026-12-13*
+🔴 FRESHNESS_STALE — 4 of 25 deps flagged across 2 of 26 enabled consumers (7-day re-emit)
 
-**skill-freshness run complete — 2026-12-06**
+Worst:
+- fleet-state ← articles/fork-cohort-*.md (MISSING 43d, class articles/weekly)
+- fleet-state ← articles/fork-release-*.md (MISSING 43d, class articles/weekly)
+- contributor-spotlight ← articles/fork-cohort-*.md (MISSING 41d, class articles/weekly)
 
-- **Verdict:** 🔴 FRESHNESS_STALE → `FRESHNESS_NO_CHANGE` (fingerprint identical to 2026-12-02 run, 4 days ago — within the 7-day dedup window)
-- **Audited:** 26 enabled consumers · 25 dependencies · 4 flagged (all MISSING, unchanged)
-- **Flagged:** `fleet-state` and `contributor-spotlight` both depend on `articles/fork-cohort-*.md` which has never been written (36 days). `fleet-state` also depends on `articles/fork-release-*.md` and `articles/contributor-spotlight-*.md` (same root cause: `fork-cohort` stuck since 2026-10-25).
-- **Notification:** suppressed — same fingerprint as last run. Next re-emit if unresolved: **2026-12-09**
-- **Files written:**
-  - `articles/skill-freshness-2026-12-06.md`
-  - `memory/topics/skill-freshness-state.json` (last_run_at updated)
-  - `memory/logs/2026-12-06.md` (log entry appended)
+Action: Unblock fork-cohort (ISS-011, stuck ~46d). Next retry: 2026-12-14 19:00 UTC. All 4 flags resolve automatically when fork-cohort completes a run.
+Full: articles/skill-freshness-2026-12-13.md
