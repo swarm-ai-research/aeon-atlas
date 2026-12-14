@@ -1,23 +1,21 @@
-Heartbeat complete.
+Heartbeat complete. No notification sent (partial-recovery turn of the ongoing ISS-011 blackout — not a fresh escalation).
 
 ## Summary
 
-Ran the **heartbeat** skill at 2026-12-13 09:50 UTC. **Overall 🔴 DEGRADED** — a continuation of the ongoing ISS-011 scheduler blackout, already notified 12-11, so **no new notification** (within the 48h dedup window).
+Ran the **heartbeat** skill for the 2026-12-14 14:00 slot (landed ~1h53 late at 15:53 UTC).
 
-**Findings (P0):**
-- **Self-check RE-BREACHED ~43.7h** — the 12-11 recovery didn't hold; heartbeat dropped 4 more slots (12-11 20:00 → 12-12 20:00). This run is the first heartbeat since 12-11 14:06.
-- **Scheduler-wide quiet ~43.8h** — last dispatch of any skill was the 12-11 14:00 cycle; all of 12-12 was a full blackout. 4 of 5 dailies breach the 48h bar (api-health-probe now dominant at ~10.0d); fleet-scorecard is the only daily still under 48h.
-- **fork-cohort 🕸 STUCK ~48.5d** — next un-stick retry is **Sun 12-14 19:00 (tomorrow)**, the key checkpoint.
-- No failed/chronic/consecutive-failure conditions. No open GitHub issues; 18 open PRs all in the known tracked set.
+**Findings — Overall 🔴 DEGRADED:**
+- **P0 self-check: CLEARED ~30h** (last success 2026-12-13 09:53Z, under the 36h bar — was ~43.7h re-breached on 12-13). 3 heartbeat slots dropped since (12-13 14:00/20:00, 12-14 08:00), so the clean 3-slot bar is not yet met.
+- **P0 fork-cohort 🕸 STUCK ~49.8d** (dispatched since 2026-10-25, never succeeded) — keeps Overall DEGRADED. Next un-stick retry **today Sun 12-14 19:00**.
+- Scheduler-wide quiet ~30h since the 12-13 09:49 cycle. Dailies breaching 48h: api-health-probe ~11.2d (dominant), fork-first-run-alert ~6.8d, skill-health ~5.8d, fleet-scorecard ~74h; skill-freshness ~30h is the only daily under 48h.
+- No failed skills, no `consecutive_failures ≥ 3`, no chronic failures. Weekly cohorts stale (all dedup-folded into ISS-011).
 
-**Notification:** NOT sent — same blackout as the 12-11 14:02 escalation, still inside the 48h dedup window.
+**Notification: NOT sent** — this is a continuation/partial recovery (self-check cleared, no fresh P0 escalation), and the same blackout is already in the last-48h logs (12-13). Channels are also 0/3 configured.
 
 **Files modified:**
-- `memory/issues/ISS-011.md` — continuation entry (NOT-notified)
-- `memory/issues/INDEX.md` — row updated
-- `docs/status.md` — regenerated (DEGRADED, 26 skills, 1 open issue, next run api-health-probe 10:00 UTC)
-- `memory/logs/2026-12-13.md` — log entry
+- `docs/status.md` — regenerated (🔴 DEGRADED, 26 skills, next run skill-leaderboard 17:00 UTC; no token report → Token pulse omitted)
+- `memory/issues/ISS-011.md` — appended 12-14 continuation entry
+- `memory/issues/INDEX.md` — updated ISS-011 row
+- `memory/logs/2026-12-14.md` — new daily log
 
-**Follow-up:** Watch 12-13 14:00 → 20:00 → 12-14 08:00 for a 3-slot clean heartbeat progression and dailies dispatching back under 48h; Sun 12-14 19:00 is the fork-cohort un-stick checkpoint. Durable offset-cron / external `workflow_dispatch` backstop remains operator-action-required.
-
-`HEARTBEAT_OK` is not applicable — `STATUS_PAGE=DEGRADED`.
+**Follow-up:** Watch 12-14 20:00 → 12-15 08:00/14:00 for a clean 3-slot heartbeat progression and the stale dailies to recover under 48h. **Today's 19:00 fork-cohort retry** is the key checkpoint — if it fires, the stuck P0 could finally clear. The durable offset-cron / external `workflow_dispatch` backstop remains operator-action-required (`skill-repair` disabled).
