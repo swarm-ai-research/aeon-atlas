@@ -1,0 +1,290 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat Status",
+        "description": "System health check and scheduler diagnostics"
+      },
+      "children": [
+        "alert-primary",
+        "sep1",
+        "details-stack"
+      ]
+    },
+    "alert-primary": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 DEGRADED — ISS-011 Scheduler Quiet Window Re-escalated",
+        "message": "12th escalation turn. Heartbeat self-check breached ~65.9 hours with critical outages."
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "details-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "metrics-section",
+        "sep2",
+        "disruptions-section",
+        "sep3",
+        "component-status-section",
+        "sep4",
+        "action-section"
+      ]
+    },
+    "metrics-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "metrics-heading",
+        "metrics-grid"
+      ]
+    },
+    "metrics-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Key Metrics",
+        "level": "h3"
+      }
+    },
+    "metrics-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-breach",
+        "stat-escalation",
+        "stat-dropped",
+        "stat-fork-stuck",
+        "stat-api-probe"
+      ]
+    },
+    "stat-breach": {
+      "type": "Stat",
+      "props": {
+        "label": "Heartbeat Self-Check Breached",
+        "value": "~65.9h"
+      }
+    },
+    "stat-escalation": {
+      "type": "Stat",
+      "props": {
+        "label": "Escalation Turn",
+        "value": "12"
+      }
+    },
+    "stat-dropped": {
+      "type": "Stat",
+      "props": {
+        "label": "Slots Dropped Since 12-14",
+        "value": "7"
+      }
+    },
+    "stat-fork-stuck": {
+      "type": "Stat",
+      "props": {
+        "label": "fork-cohort Stuck Duration",
+        "value": "~52.5d"
+      }
+    },
+    "stat-api-probe": {
+      "type": "Stat",
+      "props": {
+        "label": "api-health-probe Dominant Issue Duration",
+        "value": "~14d"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "disruptions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "disruptions-heading",
+        "disruption-list"
+      ]
+    },
+    "disruptions-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Service Disruptions",
+        "level": "h3"
+      }
+    },
+    "disruption-list": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "disruption-1",
+        "disruption-2",
+        "disruption-3",
+        "disruption-4",
+        "disruption-5"
+      ]
+    },
+    "disruption-1": {
+      "type": "Text",
+      "props": {
+        "text": "Full blackouts: 12-15 and 12-16",
+        "variant": "body"
+      }
+    },
+    "disruption-2": {
+      "type": "Text",
+      "props": {
+        "text": "fork-cohort: 12-14 un-stick retry missed; next attempt Sunday 12-21 19:00",
+        "variant": "body"
+      }
+    },
+    "disruption-3": {
+      "type": "Text",
+      "props": {
+        "text": "All 5 dailies dark (offline)",
+        "variant": "body"
+      }
+    },
+    "disruption-4": {
+      "type": "Text",
+      "props": {
+        "text": "api-health-probe: Dominant issue since ~14 days ago",
+        "variant": "body"
+      }
+    },
+    "disruption-5": {
+      "type": "Text",
+      "props": {
+        "text": "follow-up-patrol: Recovered as of 12-15",
+        "variant": "body"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "component-status-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "component-heading",
+        "component-table"
+      ]
+    },
+    "component-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Component Status Summary",
+        "level": "h3"
+      }
+    },
+    "component-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Component",
+          "Status",
+          "Details"
+        ],
+        "rows": [
+          [
+            "fork-cohort",
+            "Stuck",
+            "~52.5d, retry missed 12-14, next 12-21 19:00"
+          ],
+          [
+            "All 5 dailies",
+            "Dark",
+            "Offline, current"
+          ],
+          [
+            "api-health-probe",
+            "Dominant Issue",
+            "~14d duration"
+          ],
+          [
+            "follow-up-patrol",
+            "Recovered",
+            "Since 12-15"
+          ],
+          [
+            "Heartbeat self-check",
+            "Breached",
+            "~65.9h, 7 slots dropped since 12-14"
+          ]
+        ]
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "action-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "action-heading",
+        "root-cause-alert",
+        "operator-action-alert"
+      ]
+    },
+    "action-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Root Cause & Operator Action",
+        "level": "h3"
+      }
+    },
+    "root-cause-alert": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Root Cause Identified",
+        "message": "Native schedule dispatch gap — primary cause of scheduler quiet window and cascading failures"
+      }
+    },
+    "operator-action-alert": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "title": "Required Action",
+        "message": "Durable offset-cron / external-dispatch backstop implementation needed to prevent recurrence"
+      }
+    }
+  }
+}
