@@ -1,0 +1,185 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Freshness",
+        "description": "2026-12-17"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "alert-status",
+        "sep1",
+        "heading-impact",
+        "stack-stats",
+        "sep2",
+        "heading-worst",
+        "table-worst",
+        "sep3",
+        "heading-action",
+        "stack-action",
+        "sep4",
+        "link-full"
+      ]
+    },
+    "alert-status": {
+      "type": "Alert",
+      "props": {
+        "title": "🔴 FRESHNESS_STALE",
+        "message": "5 of 25 deps flagged (4 MISSING + 1 ⚠️ WARN) across 3 of 26 enabled consumers",
+        "type": "warning"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact Summary",
+        "level": "h3"
+      }
+    },
+    "stack-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-flagged",
+        "stat-consumers"
+      ]
+    },
+    "stat-flagged": {
+      "type": "Stat",
+      "props": {
+        "label": "Dependencies Flagged",
+        "value": "5 of 25",
+        "delta": "4 MISSING + 1 ⚠️ WARN",
+        "trend": "down"
+      }
+    },
+    "stat-consumers": {
+      "type": "Stat",
+      "props": {
+        "label": "Consumers Affected",
+        "value": "3 of 26"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-worst": {
+      "type": "Heading",
+      "props": {
+        "text": "Worst Cases",
+        "level": "h3"
+      }
+    },
+    "table-worst": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Consumer",
+          "Dependency",
+          "Status",
+          "Age/Duration",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "fleet-state",
+            "articles/fork-cohort-*.md",
+            "MISSING",
+            "47d",
+            "fork-cohort stuck ~53d, ISS-011"
+          ],
+          [
+            "contributor-spotlight",
+            "articles/fork-cohort-*.md",
+            "MISSING",
+            "45d",
+            "same root cause"
+          ],
+          [
+            "operator-scorecard",
+            "articles/fork-contributor-leaderboard-*.md",
+            "⚠️ WARN",
+            "264h / 11d",
+            "🆕 NEW this run; Dec 14 Sunday slot missed"
+          ]
+        ]
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-action": {
+      "type": "Heading",
+      "props": {
+        "text": "Action Items",
+        "level": "h3"
+      }
+    },
+    "stack-action": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "action1",
+        "action2"
+      ]
+    },
+    "action1": {
+      "type": "Text",
+      "props": {
+        "text": "fork-cohort stuck ~53d (Dec-14 retry produced no article — check ISS-011)",
+        "variant": "body"
+      }
+    },
+    "action2": {
+      "type": "Text",
+      "props": {
+        "text": "operator-scorecard WARN clears when fork-contributor-leaderboard runs Sunday Dec 21 17:00 UTC",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-full": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Report",
+        "href": "articles/skill-freshness-2026-12-17.md",
+        "source": "skill-freshness"
+      }
+    }
+  }
+}

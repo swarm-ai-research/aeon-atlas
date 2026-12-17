@@ -404,4 +404,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-13,skill-freshness,claude-sonnet-4-6,24,22544,1347541,63250
 2026-12-14,heartbeat,claude-opus-4-8,24,19987,767295,87687
 2026-12-15,follow-up-patrol,claude-sonnet-4-6,10,5423,290271,23671
-2026-12-17,heartbeat,claude-opus-4-8,28,19957,1007703,96923
+2026-12-17,skill-freshness,claude-sonnet-4-6,16,24178,906028,67553

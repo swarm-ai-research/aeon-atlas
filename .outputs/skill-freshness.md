@@ -1,10 +1,10 @@
-*Skill Freshness — 2026-12-13*
-🔴 FRESHNESS_STALE — 4 of 25 deps flagged across 2 of 26 enabled consumers (7-day re-emit)
+*Skill Freshness — 2026-12-17*
+🔴 FRESHNESS_STALE — 5 of 25 deps flagged (4 MISSING + 1 ⚠️ WARN) across 3 of 26 enabled consumers
 
 Worst:
-- fleet-state ← articles/fork-cohort-*.md (MISSING 43d, class articles/weekly)
-- fleet-state ← articles/fork-release-*.md (MISSING 43d, class articles/weekly)
-- contributor-spotlight ← articles/fork-cohort-*.md (MISSING 41d, class articles/weekly)
+- fleet-state ← `articles/fork-cohort-*.md` (MISSING, 47d — fork-cohort stuck ~53d, ISS-011)
+- contributor-spotlight ← `articles/fork-cohort-*.md` (MISSING, 45d — same root cause)
+- operator-scorecard ← `articles/fork-contributor-leaderboard-*.md` (264h / 11d, ⚠️ WARN — 🆕 NEW this run; Dec 14 Sunday slot missed)
 
-Action: Unblock fork-cohort (ISS-011, stuck ~46d). Next retry: 2026-12-14 19:00 UTC. All 4 flags resolve automatically when fork-cohort completes a run.
-Full: articles/skill-freshness-2026-12-13.md
+Action: fork-cohort stuck ~53d (Dec-14 retry produced no article — check ISS-011). operator-scorecard WARN clears when fork-contributor-leaderboard runs Sunday Dec 21 17:00 UTC.
+Full: articles/skill-freshness-2026-12-17.md
