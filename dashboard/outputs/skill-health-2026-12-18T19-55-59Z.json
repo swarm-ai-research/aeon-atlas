@@ -1,0 +1,157 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Health — 2026-12-18"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "alert-health",
+        "stat-skills",
+        "stack-telemetry",
+        "sep1",
+        "alert-stuck",
+        "sep2",
+        "stack-issues"
+      ]
+    },
+    "alert-health": {
+      "type": "Alert",
+      "props": {
+        "title": "HEALTH: OK",
+        "type": "success"
+      }
+    },
+    "stat-skills": {
+      "type": "Stat",
+      "props": {
+        "label": "Skills Healthy (Telemetry)",
+        "value": "25/26"
+      }
+    },
+    "stack-telemetry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-tel1",
+        "text-tel2",
+        "text-tel3"
+      ]
+    },
+    "text-tel1": {
+      "type": "Text",
+      "props": {
+        "text": "All telemetry-bearing skills green: success_rate ≥ 0.92, 0 consecutive failures, no failed/degraded/flapping."
+      }
+    },
+    "text-tel2": {
+      "type": "Text",
+      "props": {
+        "text": "No new signal since 2026-12-08 (hash unchanged). Daily-OK confirmation after a ~10-day skill-health gap."
+      }
+    },
+    "text-tel3": {
+      "type": "Text",
+      "props": {
+        "text": "ISS-011 scheduler blackout skipped the 12-09→12-17 18:00 slots.",
+        "variant": "muted"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "alert-stuck": {
+      "type": "Alert",
+      "props": {
+        "title": "fork-cohort STUCK ~54d",
+        "message": "Dispatched, no outcome. Heartbeat-owned. Next un-stick retry: Sun 12-21 19:00 → ISS-011",
+        "type": "warning"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-issues": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-issues",
+        "grid-stats"
+      ]
+    },
+    "heading-issues": {
+      "type": "Heading",
+      "props": {
+        "text": "Issue Summary",
+        "level": "h4"
+      }
+    },
+    "grid-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "lg"
+      },
+      "children": [
+        "col-open",
+        "col-resolved"
+      ]
+    },
+    "col-open": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-open",
+        "badge-iss011"
+      ]
+    },
+    "stat-open": {
+      "type": "Stat",
+      "props": {
+        "label": "Open Issues",
+        "value": "1"
+      }
+    },
+    "badge-iss011": {
+      "type": "Badge",
+      "props": {
+        "text": "ISS-011 (high)",
+        "variant": "destructive"
+      }
+    },
+    "col-resolved": {
+      "type": "Stat",
+      "props": {
+        "label": "Resolved This Run",
+        "value": "0"
+      }
+    }
+  }
+}
