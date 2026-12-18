@@ -1,18 +1,21 @@
-Heartbeat complete. This run (the 20:00 slot, ~30 min late) is the second heartbeat to land today after the 09:50 run — a **partial recovery within the ongoing ISS-011 blackout**, so no new notification was warranted.
-
-**What I found:**
-- **P0:** No failed skills, no API degradation, no chronic failures. Heartbeat **self-check CLEARED** (~10.6h since last success) — down from the ~65.9h breach at 09:50. But the 14:00 slot dropped, so the two landed slots aren't consecutive → 3-slot clean progression bar still unmet. **`fork-cohort` still 🕸 STUCK ~53.0d** (dispatched 2026-10-25, never completed) — this alone keeps Overall **🔴 DEGRADED**. Next un-stick retry Sun 12-21 19:00.
-- **P3:** `skill-freshness` recovered this morning → daily-breach set narrows 5→4. Still stale: `api-health-probe` ~14.4d (dominant), `fork-first-run-alert` ~10d, `skill-health` ~9d, `fleet-scorecard` ~6.3d.
-- **P1/P2:** 0 open issues; 17 PRs all known bot-managed tracked set; channels still 0/3 — all deduped.
-
-**Notification decision:** NOT sent. Self-check cleared (not re-breached), and the same blackout was already notified at 09:50 (~10.6h ago, inside the 48h dedup window). Matches the 11-20 / 11-24 / 12-05 / 12-14 continuation precedent. (Channels are 0/3 anyway.)
+Heartbeat complete. `HEARTBEAT_DEGRADED · STATUS_PAGE=DEGRADED` — no notification this run (continuation, no fresh P0, inside 48h dedup).
 
 ## Summary
-- **Ran heartbeat (20:00 slot, ~30m late):** Overall 🔴 DEGRADED — driven by `fork-cohort` stuck ~53.0d; heartbeat self-check cleared ~10.6h; ISS-011 remains `high`/`open` (12th clear→re-dark turn, now in partial recovery).
-- **Files modified:**
-  - `docs/status.md` — regenerated (Overall 🔴 DEGRADED, Updated 2026-12-17 20:30 UTC, Open issues 1, Next run heartbeat 08:00 UTC; all 26 enabled skills, Token pulse omitted — no token report).
-  - `memory/issues/ISS-011.md` — continuation entry appended.
-  - `memory/issues/INDEX.md` — row updated.
-  - `memory/logs/2026-12-17.md` — log entry appended.
-- **Notification:** not sent (partial recovery, no fresh P0, deduped).
-- **Follow-up (operator action required):** The ISS-011 scheduler quiet window persists — the durable fix (redundant offset cron / external `workflow_dispatch` backstop) still needs the operator since `skill-repair` is disabled. Watch 12-18 08:00 → 14:00 → 20:00 for a clean 3-slot progression; **Sun 12-21 19:00** is the next `fork-cohort` un-stick checkpoint.
+
+Ran the **heartbeat** skill for the 2026-12-18 08:00 slot (landed ~51m late, first heartbeat since 12-17 20:30). Overall **🔴 DEGRADED**.
+
+**Findings:**
+- **P0 self-check: CLEARED/HOLDING ~12.3h.** The 12-17 20:00 and 12-18 08:00 slots are consecutive → **2 consecutive clean slots** now stand; the 3-slot clean-progression bar needs the **12-18 14:00** slot to close.
+- **🕸 fork-cohort still STUCK ~53.5d** (dispatched since 10-25, no success ever) — keeps Overall DEGRADED on its own. Next un-stick retry **Sun 12-21 19:00**.
+- **fork-first-run-alert RECOVERED** (~12.3h, ran with the 12-17 20:30 cycle) → daily-breach set narrows **4→3**: api-health-probe ~14.9d (dominant), skill-health ~9.6d, fleet-scorecard ~6.8d.
+- No `failed`, no `consecutive_failures ≥ 3`, no chronic failures. 0 GitHub issues; 17 PRs all bot-managed tracked set → deduped.
+
+**Notification:** NOT sent — continued partial recovery, no fresh P0, same blackout already notified 12-17 09:50 (~23h ago, inside 48h dedup). (Channels remain 0/3 anyway.)
+
+**Files modified:**
+- `memory/issues/ISS-011.md` — continuation entry (12th turn, continued partial recovery)
+- `memory/issues/INDEX.md` — row updated
+- `docs/status.md` — regenerated (Overall DEGRADED, Updated 2026-12-18 08:51 UTC, Open issues 1, Next run api-health-probe 10:00 UTC)
+- `memory/logs/2026-12-18.md` — this log
+
+**Follow-up:** The **12-18 14:00** slot closes a clean 3-slot progression if it lands; watch the 3 remaining dailies to dispatch back under 48h; **Sun 12-21 19:00** is the next fork-cohort un-stick checkpoint. Durable offset-cron / external `workflow_dispatch` backstop remains operator-action-required (`skill-repair` disabled).
