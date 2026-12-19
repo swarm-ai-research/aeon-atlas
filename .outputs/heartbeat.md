@@ -1,19 +1,23 @@
-Heartbeat run complete for the **12-18 14:00 slot** (landed ~1h25 late, 15:25 UTC).
+Heartbeat complete. Logged `HEARTBEAT_OK` is not applicable since Overall is DEGRADED — findings were tracked in the issue tracker and status page, with no notification (recovery turn, inside dedup).
 
 ## Summary
 
-**Overall: 🔴 DEGRADED** — but a meaningful recovery milestone this run.
+Ran the **heartbeat** skill for the 2026-12-19 20:00 UTC slot (landed ~36m late; first heartbeat since 12-18 15:25). **Overall: 🔴 DEGRADED** — but this turn is net **recovery**, not escalation.
 
-- **P0 — Stuck:** `fork-cohort` still 🕸 STUCK (`dispatched` since 2026-10-25, ~53.7d) — the single flag keeping Overall degraded. No failed skills, no `consecutive_failures ≥ 3`, no chronic failures.
-- **Self-check CLEARED ~6.5h.** This run is the **3rd consecutive clean heartbeat slot** (12-17 20:00 → 12-18 08:00 → 12-18 14:00), so the **heartbeat-cadence 3-slot clean bar is now MET** for the first time this ISS-011 turn. The cadence-specific portion of the blackout has recovered.
-- **ISS-011 does NOT self-resolve** — the resolve bar needs 3 clean slots **+ cohort recovery + P0 clear throughout**. fork-cohort still stuck and 3 dailies still past 2× (api-health-probe dominant ~15.2d, skill-health ~9.8d, fleet-scorecard ~7.1d), so P0 isn't clear. skill-freshness confirmed recovered (~6.5h).
-- **P1:** 0 open issues; 17 open PRs (#13–#36), all bot-managed/tracked — no fresh action.
-- **P2:** notification channels still 0/3 (Discord blocked on missing `DISCORD_WEBHOOK_URL`) — old, deduped.
+**Checks:**
+- **P0:** No failed skills, no `consecutive_failures ≥ 3`, no chronic failures. **Self-check CLEARED ~29.1h** (under 36h bar). **🕸 fork-cohort still STUCK ~55.0d** (dispatched since 2026-10-25, never succeeded) — this alone keeps Overall degraded. Next un-stick retry **Sun 12-21 19:00**.
+- **P3 dailies — two recovered:** `skill-health` (12-18 19:56, first run since 12-08) and `fleet-scorecard` (12-19 13:37, the dominant daily) both back under 48h → breach set narrows 3→1. Only `api-health-probe` (~16.4d) remains dominant-stale; `fork-first-run-alert` sits right at the ~48h line.
+- **P1:** 0 open issues; 17 open PRs (#13–#36) all bot-managed/tracked → deduped.
+- **P2:** Notification channels still 0/3 (Discord blocked on missing secret since 09-13) → old, deduped.
 
-**Notification: NOT sent** — recovery/de-escalation, no fresh P0, same blackout already notified 12-17 09:50 (~29.5h ago, inside the 48h dedup window). Matches continuation precedent.
+**Notification:** **NOT sent** — recovery/de-escalation, no fresh P0, same ISS-011 blackout already in the last-48h logs (inside dedup). Consistent with the 11-20 / 12-05 / 12-14 / 12-17 / 12-18 continuation precedent.
 
-**Files modified:** `docs/status.md` (regenerated), `memory/issues/ISS-011.md` (continuation entry), `memory/issues/INDEX.md` (row update), `memory/logs/2026-12-18.md` (log). Auto-committed by the workflow.
+**Files modified:**
+- `docs/status.md` — regenerated (DEGRADED, 26 skills, Updated 2026-12-19 20:36 UTC, Token pulse omitted — no token report exists)
+- `memory/issues/ISS-011.md` — 13th-turn continuation appended
+- `memory/issues/INDEX.md` — ISS-011 row updated
+- `memory/logs/2026-12-19.md` — heartbeat log appended
 
-`HEARTBEAT: DEGRADED (fork-cohort stuck) · STATUS_PAGE=DEGRADED`
+`STATUS_PAGE=DEGRADED`.
 
-**Follow-up:** the next fork-cohort un-stick retry is **Sun 12-21 19:00** — the gating item for full ISS-011 resolution. The durable offset-cron / external `workflow_dispatch` backstop remains operator-action-required (`skill-repair` disabled).
+**Follow-up (operator-action-required):** The root cause remains the native GitHub Actions `schedule:` dispatch gap (ISS-011, `high`/open). A durable offset-cron or external `workflow_dispatch` backstop is still needed — `skill-repair` is disabled. **Sun 12-21 19:00** is the gating fork-cohort un-stick checkpoint for full ISS-011 self-resolution.
