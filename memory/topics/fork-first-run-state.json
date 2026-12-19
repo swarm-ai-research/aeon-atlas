@@ -1,7 +1,7 @@
 {
   "parent_repo": "aeonfun/diel-cloud",
-  "last_run": "2026-12-17",
-  "last_status": "FORK_FIRST_RUN_ALERT_PARENT_CHANGED",
+  "last_run": "2026-12-19",
+  "last_status": "FORK_FIRST_RUN_ALERT_OK",
   "seen": {
     "joodjameal-ship-it/aeon": {
       "first_seen_active_at": "2026-12-17",
@@ -182,6 +182,48 @@
       "first_seen_active_run_at": "2026-12-17T00:00:00Z",
       "announced_at": "2026-12-17",
       "stargazers": 2
+    },
+    "nurstark/aeon-upstream": {
+      "first_seen_active_at": "2026-12-19",
+      "first_seen_active_run_at": "2026-12-19T19:04:51Z",
+      "announced_at": "2026-12-19",
+      "stargazers": 0
+    },
+    "beijiangqukuailian/aeon": {
+      "first_seen_active_at": "2026-12-19",
+      "first_seen_active_run_at": "2026-12-19T20:32:36Z",
+      "announced_at": "2026-12-19",
+      "stargazers": 0
+    },
+    "youpsla/aeon": {
+      "first_seen_active_at": "2026-12-19",
+      "first_seen_active_run_at": "2026-12-19T20:17:13Z",
+      "announced_at": "2026-12-19",
+      "stargazers": 0
+    },
+    "damo-nu11/aeon-minebean": {
+      "first_seen_active_at": "2026-12-19",
+      "first_seen_active_run_at": "2026-12-19T20:30:32Z",
+      "announced_at": "2026-12-19",
+      "stargazers": 0
+    },
+    "boodszw/boodszw_bread": {
+      "first_seen_active_at": "2026-12-19",
+      "first_seen_active_run_at": "2026-12-19T20:18:27Z",
+      "announced_at": "2026-12-19",
+      "stargazers": 0
+    },
+    "ether-btc/aeon": {
+      "first_seen_active_at": "2026-12-19",
+      "first_seen_active_run_at": "2026-12-19T20:28:51Z",
+      "announced_at": "2026-12-19",
+      "stargazers": 0
+    },
+    "madebyshun/blueagent-aeon": {
+      "first_seen_active_at": "2026-12-19",
+      "first_seen_active_run_at": "2026-12-19T18:04:29Z",
+      "announced_at": "2026-12-19",
+      "stargazers": 0
     }
   }
 }

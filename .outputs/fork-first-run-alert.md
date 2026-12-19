@@ -1,18 +1,14 @@
-Done. Here's the run summary:
+*7 new forks live — 2026-12-19*
 
-## Summary
+The fleet picked up 7 first-time activators in the last day.
 
-**Status: `FORK_FIRST_RUN_ALERT_PARENT_CHANGED`** — no notifications sent.
+- @NurstarK — NurstarK/aeon-upstream (0 stars)
+- @beijiangqukuailian — beijiangqukuailian/aeon (0 stars)
+- @youpsla — youpsla/aeon (0 stars)
+- @damo-nu11 — damo-nu11/aeon-minebean (0 stars)
+- @Boodszw — Boodszw/Boodszw_Bread (0 stars)
+- @ether-btc — ether-btc/aeon (0 stars)
+- @madebyshun — madebyshun/blueagent-aeon (0 stars)
 
-**What happened:**
-- `aeonfun/aeon` was renamed to `aeonfun/diel-cloud` on GitHub. The skill resolved the new canonical parent name and detected the mismatch against the stored `parent_repo: "aeonfun/aeon"`.
-- Per spec: seen-list was reset for the new parent.
-- Live fallback ran (no cohort state file present). Checked 36 candidate forks with `pushed_at ≥ 2026-12-10`.
-- Found **29 currently ACTIVE forks** (workflow run within 7 days).
-- Backfill applied: all 29 active forks + `swarm-ai-research/aeon-atlas` (this instance) seeded into the new seen-list with `announced_at: 2026-12-17` — no per-fork alerts emitted on this first run.
-
-**Files modified:**
-- `memory/topics/fork-first-run-state.json` — reset with new parent `aeonfun/diel-cloud`, 30 backfilled entries
-- `memory/logs/2026-12-17.md` — log block appended
-
-**Next run:** Tomorrow's run will diff the live active set against the 30-entry seen-list and alert normally on any new activators.
+Parent: aeonfun/diel-cloud
+Full list will land in Sunday's fork-cohort digest.

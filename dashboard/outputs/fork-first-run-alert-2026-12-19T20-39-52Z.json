@@ -1,0 +1,150 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "7 new forks live — 2026-12-19"
+      },
+      "children": [
+        "text-desc",
+        "separator-1",
+        "forks-stack",
+        "separator-2",
+        "footer-stack",
+        "digest-note"
+      ]
+    },
+    "text-desc": {
+      "type": "Text",
+      "props": {
+        "text": "The fleet picked up 7 first-time activators in the last day.",
+        "variant": "lead"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "forks-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fork-1",
+        "fork-2",
+        "fork-3",
+        "fork-4",
+        "fork-5",
+        "fork-6",
+        "fork-7"
+      ]
+    },
+    "fork-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aeon-upstream",
+        "href": "https://github.com/NurstarK/aeon-upstream",
+        "source": "@NurstarK",
+        "score": "0 stars"
+      }
+    },
+    "fork-2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aeon",
+        "href": "https://github.com/beijiangqukuailian/aeon",
+        "source": "@beijiangqukuailian",
+        "score": "0 stars"
+      }
+    },
+    "fork-3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aeon",
+        "href": "https://github.com/youpsla/aeon",
+        "source": "@youpsla",
+        "score": "0 stars"
+      }
+    },
+    "fork-4": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aeon-minebean",
+        "href": "https://github.com/damo-nu11/aeon-minebean",
+        "source": "@damo-nu11",
+        "score": "0 stars"
+      }
+    },
+    "fork-5": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Boodszw_Bread",
+        "href": "https://github.com/Boodszw/Boodszw_Bread",
+        "source": "@Boodszw",
+        "score": "0 stars"
+      }
+    },
+    "fork-6": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aeon",
+        "href": "https://github.com/ether-btc/aeon",
+        "source": "@ether-btc",
+        "score": "0 stars"
+      }
+    },
+    "fork-7": {
+      "type": "StoryLink",
+      "props": {
+        "title": "blueagent-aeon",
+        "href": "https://github.com/madebyshun/blueagent-aeon",
+        "source": "@madebyshun",
+        "score": "0 stars"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "parent-label",
+        "parent-link"
+      ]
+    },
+    "parent-label": {
+      "type": "Text",
+      "props": {
+        "text": "Parent:",
+        "variant": "caption"
+      }
+    },
+    "parent-link": {
+      "type": "Link",
+      "props": {
+        "label": "aeonfun/diel-cloud",
+        "href": "https://github.com/aeonfun/diel-cloud"
+      }
+    },
+    "digest-note": {
+      "type": "Text",
+      "props": {
+        "text": "Full list will land in Sunday's fork-cohort digest.",
+        "variant": "caption"
+      }
+    }
+  }
+}
