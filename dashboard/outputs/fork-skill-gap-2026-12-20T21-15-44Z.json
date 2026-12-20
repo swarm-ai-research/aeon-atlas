@@ -1,0 +1,213 @@
+{
+  "root": "fork-gap-card",
+  "state": {},
+  "elements": {
+    "fork-gap-card": {
+      "type": "Card",
+      "props": {
+        "title": "Fork Skill Gap",
+        "description": "2026-12-20 — aeonfun/diel-cloud"
+      },
+      "children": [
+        "wide-gap-alert",
+        "audit-section",
+        "top-forks-section",
+        "unadopted-section",
+        "full-report-link"
+      ]
+    },
+    "wide-gap-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "WIDE_GAP",
+        "message": "4 forks each missing 50+ upstream skills",
+        "type": "warning"
+      }
+    },
+    "audit-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "audit-heading",
+        "audit-stats"
+      ]
+    },
+    "audit-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Audit Summary",
+        "level": "h3"
+      }
+    },
+    "audit-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "audited-stat",
+        "upstream-stat",
+        "median-stat"
+      ]
+    },
+    "audited-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Forks Audited",
+        "value": "7 of 18"
+      }
+    },
+    "upstream-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Upstream Skills",
+        "value": "171"
+      }
+    },
+    "median-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Median Missing (Readable Forks)",
+        "value": "50"
+      }
+    },
+    "audit-note": {
+      "type": "Text",
+      "props": {
+        "text": "11 forks have no skills.json manifest",
+        "variant": "caption"
+      }
+    },
+    "top-forks-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-forks-heading",
+        "fork-row-1",
+        "fork-row-2",
+        "fork-row-3"
+      ]
+    },
+    "top-forks-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top 3 Forks by Gap",
+        "level": "h3"
+      }
+    },
+    "fork-row-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "fork-1-badge",
+        "fork-1-details"
+      ]
+    },
+    "fork-1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "@Boodszw",
+        "variant": "outline"
+      }
+    },
+    "fork-1-details": {
+      "type": "Text",
+      "props": {
+        "text": "Boodszw_Bread — missing 58 (other, dev, crypto)",
+        "variant": "body"
+      }
+    },
+    "fork-row-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "fork-2-badge",
+        "fork-2-details"
+      ]
+    },
+    "fork-2-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "@madebyshun",
+        "variant": "outline"
+      }
+    },
+    "fork-2-details": {
+      "type": "Text",
+      "props": {
+        "text": "blueagent-aeon — missing 53 (other, dev, crypto)",
+        "variant": "body"
+      }
+    },
+    "fork-row-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "fork-3-badge",
+        "fork-3-details"
+      ]
+    },
+    "fork-3-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "@damo-nu11",
+        "variant": "outline"
+      }
+    },
+    "fork-3-details": {
+      "type": "Text",
+      "props": {
+        "text": "aeon-minebean — missing 51 (other, dev, crypto)",
+        "variant": "body"
+      }
+    },
+    "unadopted-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "unadopted-heading",
+        "unadopted-text"
+      ]
+    },
+    "unadopted-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Unadopted Upstream Skills",
+        "level": "h3"
+      }
+    },
+    "unadopted-text": {
+      "type": "Text",
+      "props": {
+        "text": "Adopted by 5 of 7 forks: contract-audit, deployer-trace, fleet-scorecard, fork-health-score, mcp-pulse (and 9 more)",
+        "variant": "body"
+      }
+    },
+    "full-report-link": {
+      "type": "Link",
+      "props": {
+        "label": "Full report: articles/fork-skill-gap-2026-12-20.md",
+        "href": "articles/fork-skill-gap-2026-12-20.md"
+      }
+    }
+  }
+}
