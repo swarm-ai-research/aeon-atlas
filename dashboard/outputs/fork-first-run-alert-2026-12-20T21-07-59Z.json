@@ -1,0 +1,98 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "New fork live — 2026-12-20 — enuno/noesis-aeon"
+      },
+      "children": [
+        "text-welcome",
+        "separator-1",
+        "metadata-section",
+        "separator-2",
+        "links-section"
+      ]
+    },
+    "text-welcome": {
+      "type": "Text",
+      "props": {
+        "text": "@enuno just ran their first workflow on Aeon. Welcome to the running fleet.",
+        "variant": "body"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "metadata-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-stars",
+        "text-first-run",
+        "text-when"
+      ]
+    },
+    "stat-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "0"
+      }
+    },
+    "text-first-run": {
+      "type": "Text",
+      "props": {
+        "text": "First run: scheduler: cron",
+        "variant": "caption"
+      }
+    },
+    "text-when": {
+      "type": "Text",
+      "props": {
+        "text": "When: ~8min ago",
+        "variant": "caption"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "links-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "link-fork",
+        "link-run"
+      ]
+    },
+    "link-fork": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Fork",
+        "href": "https://github.com/enuno/noesis-aeon",
+        "source": "GitHub"
+      }
+    },
+    "link-run": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Run",
+        "href": "https://github.com/enuno/noesis-aeon/actions/runs/50679001408",
+        "source": "GitHub Actions"
+      }
+    }
+  }
+}

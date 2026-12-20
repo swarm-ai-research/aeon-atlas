@@ -1,6 +1,6 @@
 {
   "parent_repo": "aeonfun/diel-cloud",
-  "last_run": "2026-12-19",
+  "last_run": "2026-12-20",
   "last_status": "FORK_FIRST_RUN_ALERT_OK",
   "seen": {
     "joodjameal-ship-it/aeon": {
@@ -223,6 +223,24 @@
       "first_seen_active_at": "2026-12-19",
       "first_seen_active_run_at": "2026-12-19T18:04:29Z",
       "announced_at": "2026-12-19",
+      "stargazers": 0
+    },
+    "omerf3450-lab/aeon": {
+      "first_seen_active_at": "2026-12-20",
+      "first_seen_active_run_at": "2026-12-20T19:33:46Z",
+      "announced_at": "2026-12-20",
+      "stargazers": 0
+    },
+    "svector-anu/aeon": {
+      "first_seen_active_at": "2026-12-20",
+      "first_seen_active_run_at": "2026-12-20T20:10:14Z",
+      "announced_at": "2026-12-20",
+      "stargazers": 0
+    },
+    "enuno/noesis-aeon": {
+      "first_seen_active_at": "2026-12-20",
+      "first_seen_active_run_at": "2026-12-20T20:58:24Z",
+      "announced_at": "2026-12-20",
       "stargazers": 0
     }
   }

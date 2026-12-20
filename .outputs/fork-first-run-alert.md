@@ -1,14 +1,10 @@
-*7 new forks live — 2026-12-19*
+*New fork live — 2026-12-20 — enuno/noesis-aeon*
 
-The fleet picked up 7 first-time activators in the last day.
+@enuno just ran their first workflow on Aeon. Welcome to the running fleet.
 
-- @NurstarK — NurstarK/aeon-upstream (0 stars)
-- @beijiangqukuailian — beijiangqukuailian/aeon (0 stars)
-- @youpsla — youpsla/aeon (0 stars)
-- @damo-nu11 — damo-nu11/aeon-minebean (0 stars)
-- @Boodszw — Boodszw/Boodszw_Bread (0 stars)
-- @ether-btc — ether-btc/aeon (0 stars)
-- @madebyshun — madebyshun/blueagent-aeon (0 stars)
+Stars: 0
+First run: scheduler: cron
+When: ~8min ago
 
-Parent: aeonfun/diel-cloud
-Full list will land in Sunday's fork-cohort digest.
+Fork: https://github.com/enuno/noesis-aeon
+Run: https://github.com/enuno/noesis-aeon/actions/runs/50679001408
