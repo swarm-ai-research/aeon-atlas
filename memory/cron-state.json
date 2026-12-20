@@ -1,7 +1,7 @@
 {
   "heartbeat": {
-    "last_dispatch": "2026-12-19T20:35:19Z",
-    "last_status": "success",
+    "last_dispatch": "2026-12-20T21:00:38Z",
+    "last_status": "dispatched",
     "last_failed": "2026-06-06T12:56:45Z",
     "total_runs": 387,
     "total_successes": 358,
@@ -88,8 +88,8 @@
     "success_rate": 1
   },
   "contributor-spotlight": {
-    "last_dispatch": "2026-11-15T21:13:43Z",
-    "last_status": "success",
+    "last_dispatch": "2026-12-20T21:00:38Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-15T21:15:32Z",
     "total_runs": 2,
     "total_successes": 2,
@@ -98,8 +98,8 @@
     "success_rate": 1
   },
   "fork-first-run-alert": {
-    "last_dispatch": "2026-12-19T20:35:19Z",
-    "last_status": "success",
+    "last_dispatch": "2026-12-20T21:00:38Z",
+    "last_status": "dispatched",
     "last_success": "2026-12-19T20:40:19Z",
     "total_runs": 17,
     "total_successes": 17,
@@ -118,8 +118,8 @@
     "success_rate": 1
   },
   "fork-skill-gap": {
-    "last_dispatch": "2026-11-15T21:13:43Z",
-    "last_status": "success",
+    "last_dispatch": "2026-12-20T21:00:38Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-15T21:23:05Z",
     "total_runs": 4,
     "total_successes": 4,
