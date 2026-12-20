@@ -1,0 +1,64 @@
+diff --git a/.github/workflows/aeon.yml b/.github/workflows/aeon.yml
+index a3e3767c..6bf7d9fa 100644
+--- a/.github/workflows/aeon.yml
++++ b/.github/workflows/aeon.yml
+@@ -273,6 +273,7 @@ jobs:
+           SKILL_VAR: ${{ inputs.var }}
+           SKILL_NAME: ${{ steps.skill.outputs.name }}
+           INPUT_MODEL: ${{ inputs.model }}
++          _CHAIN_CTX: ${{ inputs.chain_context_file }}
+         run: |
+           TODAY=$(date -u +%Y-%m-%d)
+           export SKILL_NAME
+@@ -460,7 +461,7 @@ jobs:
+           VAR="$SKILL_VAR"
+
+           # Build prompt — inject chain context if running as part of a chain
+-          CHAIN_CTX="${{ inputs.chain_context_file }}"
++          CHAIN_CTX="$_CHAIN_CTX"
+           if [ -n "$CHAIN_CTX" ] && [ -f "$CHAIN_CTX" ]; then
+             CONTEXT=$(cat "$CHAIN_CTX")
+             PROMPT="Today is $TODAY.
+diff --git a/.github/workflows/chain-runner.yml b/.github/workflows/chain-runner.yml
+index 20717995..715c4df6 100644
+--- a/.github/workflows/chain-runner.yml
++++ b/.github/workflows/chain-runner.yml
+@@ -36,9 +36,10 @@ jobs:
+       - name: Run chain
+         env:
+           GH_TOKEN: ${{ secrets.GH_GLOBAL || secrets.GITHUB_TOKEN }}
++          _CHAIN: ${{ inputs.chain }}
+         run: |
+           set -euo pipefail
+-          CHAIN="${{ inputs.chain }}"
++          CHAIN="$_CHAIN"
+           NOW_ISO=$(date -u +%FT%TZ)
+           echo "Running chain: $CHAIN"
+
+@@ -283,8 +284,9 @@ jobs:
+         if: always()
+         env:
+           GH_TOKEN: ${{ secrets.GH_GLOBAL || secrets.GITHUB_TOKEN }}
++          _CHAIN: ${{ inputs.chain }}
+         run: |
+-          CHAIN="${{ inputs.chain }}"
++          CHAIN="$_CHAIN"
+           NOW_ISO=$(date -u +%FT%TZ)
+           STATUS="${CHAIN_STATUS:-failed}"
+           STATE_FILE="memory/cron-state.json"
+diff --git a/.github/workflows/messages.yml b/.github/workflows/messages.yml
+index 042a2d68..9d0974e2 100644
+--- a/.github/workflows/messages.yml
++++ b/.github/workflows/messages.yml
+@@ -572,9 +572,10 @@ jobs:
+         env:
+           _INPUT_MESSAGE: ${{ inputs.message }}
+           _INPUT_SOURCE: ${{ inputs.source }}
++          _CLIENT_PAYLOAD_MESSAGE: ${{ toJson(github.event.client_payload.message) }}
+         run: |
+           if [ "${{ github.event_name }}" = "repository_dispatch" ]; then
+-            MESSAGE=$(echo '${{ toJson(github.event.client_payload.message) }}' | jq -r '.')
++            MESSAGE=$(printf '%s' "$_CLIENT_PAYLOAD_MESSAGE" | jq -r '.')
+             TYPE="${{ github.event.action }}"
+             SOURCE="webhook"
+             case "$TYPE" in
