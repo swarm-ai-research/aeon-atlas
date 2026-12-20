@@ -413,3 +413,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-19,fork-first-run-alert,claude-sonnet-4-6,29,16652,1348541,57699
 2026-12-20,skill-evals,claude-sonnet-4-6,16,12644,723283,51930
 2026-12-20,fleet-scorecard,claude-sonnet-4-6,15,3699,438416,20203
+2026-12-20,fork-contributor-leaderboard,claude-sonnet-4-6,13,9038,441461,38412
