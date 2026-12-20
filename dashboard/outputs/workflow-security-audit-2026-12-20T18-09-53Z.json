@@ -1,0 +1,81 @@
+{
+  "root": "card_audit",
+  "state": {},
+  "elements": {
+    "card_audit": {
+      "type": "Card",
+      "props": {
+        "title": "Workflow Audit — 2026-12-20"
+      },
+      "children": [
+        "stats_grid",
+        "separator_1",
+        "critical_alert",
+        "pr_link"
+      ]
+    },
+    "stats_grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "md"
+      },
+      "children": [
+        "stat_critical",
+        "stat_high",
+        "stat_fixed",
+        "stat_manual"
+      ]
+    },
+    "stat_critical": {
+      "type": "Stat",
+      "props": {
+        "label": "New Critical",
+        "value": "1"
+      }
+    },
+    "stat_high": {
+      "type": "Stat",
+      "props": {
+        "label": "New High",
+        "value": "3"
+      }
+    },
+    "stat_fixed": {
+      "type": "Stat",
+      "props": {
+        "label": "Fixed (Patch)",
+        "value": "3"
+      }
+    },
+    "stat_manual": {
+      "type": "Stat",
+      "props": {
+        "label": "Manual",
+        "value": "4"
+      }
+    },
+    "separator_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "critical_alert": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "Top Chain: messages.yml toJson(client_payload) Single-Quote Breakout",
+        "message": "RCE on the runner with GH_GLOBAL + all API secrets, reachable by any chat user via the relay."
+      }
+    },
+    "pr_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PR #38",
+        "href": "https://github.com/swarm-ai-research/aeon-atlas/pull/38",
+        "source": "GitHub"
+      }
+    }
+  }
+}
