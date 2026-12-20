@@ -1,0 +1,200 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "heartbeat — System Health"
+      },
+      "children": [
+        "alert-main",
+        "sep1",
+        "issues-section",
+        "sep2",
+        "recovery-section"
+      ]
+    },
+    "alert-main": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 DEGRADED",
+        "message": "Fresh P0: skill-leaderboard's Sunday run was cancelled and is now frozen in cron-state as 'dispatched'"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "issues-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "issues-title",
+        "failure-mode",
+        "root-cause",
+        "impact",
+        "issue-ref"
+      ]
+    },
+    "issues-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Details",
+        "level": "h3"
+      }
+    },
+    "failure-mode": {
+      "type": "Text",
+      "props": {
+        "text": "Same failure mode as fork-cohort (stuck ~56 days)"
+      }
+    },
+    "root-cause": {
+      "type": "Text",
+      "props": {
+        "text": "A stale 'dispatched' status makes the scheduler treat the skill as still in-flight and skip it"
+      }
+    },
+    "impact": {
+      "type": "Text",
+      "props": {
+        "text": "Neither self-recovers — both weekly outputs stay frozen until the two cron-state entries are reset"
+      }
+    },
+    "issue-ref": {
+      "type": "Badge",
+      "props": {
+        "text": "ISS-012",
+        "variant": "outline"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "recovery-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "recovery-title",
+        "recovery-status",
+        "healthy-runs-stack",
+        "heartbeat-check"
+      ]
+    },
+    "recovery-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Recovery",
+        "level": "h3"
+      }
+    },
+    "recovery-status": {
+      "type": "Alert",
+      "props": {
+        "type": "success",
+        "message": "The native scheduler is clearly recovering from the ISS-011 blackout"
+      }
+    },
+    "healthy-runs-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "healthy-label",
+        "badges-row"
+      ]
+    },
+    "healthy-label": {
+      "type": "Text",
+      "props": {
+        "text": "Successfully ran today:",
+        "variant": "lead"
+      }
+    },
+    "badges-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-evals",
+        "badge-scorecard",
+        "badge-fork-contrib",
+        "badge-workflow-sec",
+        "badge-spotlight"
+      ]
+    },
+    "badge-evals": {
+      "type": "Badge",
+      "props": {
+        "text": "skill-evals",
+        "variant": "secondary"
+      }
+    },
+    "badge-scorecard": {
+      "type": "Badge",
+      "props": {
+        "text": "fleet-scorecard",
+        "variant": "secondary"
+      }
+    },
+    "badge-fork-contrib": {
+      "type": "Badge",
+      "props": {
+        "text": "fork-contributor-leaderboard",
+        "variant": "secondary"
+      }
+    },
+    "badge-workflow-sec": {
+      "type": "Badge",
+      "props": {
+        "text": "workflow-security-audit",
+        "variant": "secondary"
+      }
+    },
+    "badge-spotlight": {
+      "type": "Badge",
+      "props": {
+        "text": "contributor-spotlight",
+        "variant": "secondary"
+      }
+    },
+    "heartbeat-check": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-heartbeat",
+        "caption-24h"
+      ]
+    },
+    "stat-heartbeat": {
+      "type": "Stat",
+      "props": {
+        "label": "Heartbeat self-check",
+        "value": "Healthy"
+      }
+    },
+    "caption-24h": {
+      "type": "Text",
+      "props": {
+        "text": "(~24h)",
+        "variant": "caption"
+      }
+    }
+  }
+}
