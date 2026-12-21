@@ -416,4 +416,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-20,fork-contributor-leaderboard,claude-sonnet-4-6,13,9038,441461,38412
 2026-12-20,fork-skill-gap,claude-sonnet-4-6,97,60335,6631400,102474
 2026-12-21,fleet-scorecard,claude-sonnet-4-6,17,3713,505015,19569
-2026-12-21,heartbeat,claude-opus-4-8,24,19529,704156,71364
+2026-12-21,fork-first-run-alert,claude-sonnet-4-6,25,19298,1244658,66638

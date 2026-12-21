@@ -1,7 +1,7 @@
 {
   "parent_repo": "aeonfun/diel-cloud",
-  "last_run": "2026-12-20",
-  "last_status": "FORK_FIRST_RUN_ALERT_OK",
+  "last_run": "2026-12-21",
+  "last_status": "FORK_FIRST_RUN_ALERT_QUIET",
   "seen": {
     "joodjameal-ship-it/aeon": {
       "first_seen_active_at": "2026-12-17",
