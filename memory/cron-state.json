@@ -99,10 +99,10 @@
   },
   "fork-first-run-alert": {
     "last_dispatch": "2026-12-21T21:48:04Z",
-    "last_status": "dispatched",
-    "last_success": "2026-12-20T21:08:40Z",
-    "total_runs": 18,
-    "total_successes": 18,
+    "last_status": "success",
+    "last_success": "2026-12-21T21:53:34Z",
+    "total_runs": 19,
+    "total_successes": 19,
     "total_failures": 0,
     "consecutive_failures": 0,
     "success_rate": 1
