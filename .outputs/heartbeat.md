@@ -2,18 +2,21 @@ Heartbeat complete.
 
 ## Summary
 
-Ran the **heartbeat** skill (12-22 08:00 slot, landed ~1h38 late at 09:37 UTC). Overall fleet status: **🔴 DEGRADED**, **no notification sent** (deduped — no fresh P0).
+Ran the **heartbeat** skill (2026-12-22 20:00 slot, landing ~1h55 late at 21:55 UTC). Read `MEMORY.md`, the last two days of logs, `cron-state.json`, `issues/INDEX.md`, and `aeon.yml`; soul files are empty so neutral tone applied.
 
-**Checks:**
-- **P0 — Failed/stuck:** No `failed` entries, no `consecutive_failures ≥ 3`, no chronic failures. Two stuck `dispatched` skills persist under **ISS-012**: `skill-leaderboard` (~39.7h) and `fork-cohort` (~58d). Both already notified 12-20 (inside 48h dedup). Heartbeat self-check **cleared** (~11.8h, well under 36h).
-- **P1:** 0 open GitHub issues; 18 open PRs, all bot-managed/tracked (nothing fresh/actionable).
-- **P2:** Notification channels still 0/3 (Discord blocked, old).
-- **P3:** ISS-011 scheduler recovery holding on daily cadence (fleet-scorecard, fork-first-run-alert, heartbeat all firing) but still partial — `api-health-probe` (~19d frozen), `skill-health` (~3.6d), `skill-freshness` (~4.0d) breach 48h; weekly/Monday cohorts stale. No new regression vs 12-21.
+**Overall: 🔴 DEGRADED — no notification sent (deduped).**
 
-**Notification decision:** NO — no fresh P0; both stuck skills already notified via ISS-012 within the 48h window, and the blackout lineage appears in the last-48h logs.
+- **P0 — Failed & stuck:** No failed skills, no ≥3 consecutive failures, no chronic (<50%) skills. Two stuck `dispatched` skills persist under **ISS-012** — `fork-cohort` (~58d) and `skill-leaderboard` (~52h) — both already notified 12-20 and inside the 48h log-dedup window. Self-check cleared (~12.3h, well under 36h).
+- **P1:** 0 open GitHub issues; 18 open PRs, all in the known bot-managed tracked set. No fresh actionable item.
+- **P2:** Discord still 0/3 channels (operator action pending since 09-13) — old, deduped.
+- **P3 — ISS-011 recovery holding, still partial:** net improvement vs this morning — **skill-freshness recovered** today, joining fleet-scorecard + fork-first-run-alert + heartbeat as healthy dailies. Still breaching 48h: **api-health-probe** (~19.5d, frozen since 12-03) and **skill-health** (~4.1d); weekly/Monday cohorts remain stale. No new regression.
+
+No notification warranted (no fresh P0, no threshold crossing).
 
 **Files modified:**
-- `docs/status.md` — regenerated (DEGRADED, Updated 2026-12-22 09:37 UTC, 2 open issues, next run api-health-probe at 10:00 UTC, all 26 enabled skills). Token pulse omitted (no token-report article exists).
-- `memory/logs/2026-12-22.md` — logged findings.
+- `docs/status.md` — regenerated (DEGRADED; 26 skills; 2 open issues; next run heartbeat 08:00 UTC)
+- `memory/logs/2026-12-22.md` — appended heartbeat run log
 
-**Follow-up (operator-action-required, unchanged):** manually reset the stale `fork-cohort` + `skill-leaderboard` `dispatched` entries in `memory/cron-state.json` (ISS-012); ship the durable recorder fix (mark cancelled/timed-out runs `failed`) and an offset-cron / external `workflow_dispatch` backstop for the scheduler quiet-window issue (ISS-011).
+No issue-tracker change (ISS-011/ISS-012 both current).
+
+**Follow-up (operator-action-required, unchanged):** manually reset the stale `fork-cohort` + `skill-leaderboard` `dispatched` entries in `cron-state.json` (ISS-012); ship the recorder fix (mark cancelled/timed-out runs `failed`) and the offset-cron / external `workflow_dispatch` backstop; watch for a clean 3-slot heartbeat progression and api-health-probe back under 48h before ISS-011 can self-resolve.
