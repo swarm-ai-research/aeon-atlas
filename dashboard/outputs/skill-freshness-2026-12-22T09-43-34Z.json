@@ -1,0 +1,178 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Freshness — 2026-12-22"
+      },
+      "children": [
+        "alert-status",
+        "stats-overview",
+        "sep1",
+        "heading-worst",
+        "table-worst",
+        "sep2",
+        "heading-cleared",
+        "table-cleared",
+        "sep3",
+        "heading-action",
+        "text-action",
+        "sep4",
+        "link-full-report"
+      ]
+    },
+    "alert-status": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "FRESHNESS_STALE",
+        "message": "4 of 25 deps flagged across 2 of 26 enabled consumers"
+      }
+    },
+    "stats-overview": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-flagged",
+        "stat-consumers"
+      ]
+    },
+    "stat-flagged": {
+      "type": "Stat",
+      "props": {
+        "label": "Flagged dependencies",
+        "value": "4 of 25"
+      }
+    },
+    "stat-consumers": {
+      "type": "Stat",
+      "props": {
+        "label": "Affected consumers",
+        "value": "2 of 26"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-worst": {
+      "type": "Heading",
+      "props": {
+        "text": "Worst",
+        "level": "h3"
+      }
+    },
+    "table-worst": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Consumer",
+          "Dependency",
+          "Status",
+          "Class",
+          "Severity",
+          "Duration"
+        ],
+        "rows": [
+          [
+            "fleet-state",
+            "articles/fork-cohort-*.md",
+            "NEVER written",
+            "articles/weekly",
+            "MISSING",
+            "52d persistent"
+          ],
+          [
+            "fleet-state",
+            "articles/fork-release-*.md",
+            "NEVER written",
+            "articles/weekly",
+            "MISSING",
+            "52d persistent"
+          ],
+          [
+            "contributor-spotlight",
+            "articles/fork-cohort-*.md",
+            "NEVER written",
+            "articles/weekly",
+            "MISSING",
+            "50d persistent"
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-cleared": {
+      "type": "Heading",
+      "props": {
+        "text": "Cleared",
+        "level": "h3"
+      }
+    },
+    "table-cleared": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Consumer",
+          "Dependency",
+          "Change",
+          "Last Run"
+        ],
+        "rows": [
+          [
+            "operator-scorecard",
+            "articles/fork-contributor-leaderboard-*.md",
+            "STALE → OK",
+            "2026-12-20"
+          ]
+        ]
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-action": {
+      "type": "Heading",
+      "props": {
+        "text": "Action",
+        "level": "h3"
+      }
+    },
+    "text-action": {
+      "type": "Text",
+      "props": {
+        "text": "Check fork-cohort run history with ./scripts/skill-runs --skill fork-cohort --hours 168",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-full-report": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Report: articles/skill-freshness-2026-12-22.md",
+        "href": "articles/skill-freshness-2026-12-22.md",
+        "source": "skill-freshness"
+      }
+    }
+  }
+}
