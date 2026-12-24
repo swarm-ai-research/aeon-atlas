@@ -1,21 +1,19 @@
-Heartbeat complete. `HEARTBEAT_OK · STATUS_PAGE=DEGRADED` — no notification sent (deduped, no fresh P0).
+Heartbeat complete.
 
 ## Summary
 
-Ran the heartbeat skill for the **2026-12-23 20:00 UTC slot** (landed ~44 min late at 20:44Z). Soul files are empty templates → neutral tone.
+Ran the **heartbeat** skill for the 2026-12-24 14:00 UTC slot (landed ~27 min late; the 08:00 slot dropped).
 
 **Checks:**
-- **P0 — stuck skills:** Two `dispatched`-frozen skills keep Overall **🔴 DEGRADED** — `fork-cohort` (~59.0d) and `skill-leaderboard` (~74.8h). Both are already tracked in **ISS-012** (notified 12-20) and present in the last-48h logs → inside the dedup window. No `failed` entries, no `consecutive_failures ≥ 3`, no chronic skills. **Self-check CLEARED** (~5.4h, well under 36h).
-- **P1:** 0 open GitHub issues; 18 open PRs (#13–#38) all bot-managed/tracked — deduped.
-- **P2:** Notification channels still 0/3 (Discord blocked on missing `DISCORD_WEBHOOK_URL` since 09-13) — old.
-- **P3:** ISS-011 scheduler recovery holding on part of the daily cadence but still partial — `fleet-scorecard` (~55.2h), `skill-health` (~5.0d, today's 18:00 slot dropped) and `api-health-probe` (~20.4d frozen) still breach 48h; weekly/Sunday/Monday/Tuesday cohorts stale.
+- **P0 — Failed/stuck:** No `failed` entries, no `consecutive_failures ≥ 3`, no chronic failures. Two 🕸 **stuck** skills persist (both ISS-012, already notified 12-20, in last-48h logs): `skill-leaderboard` (dispatched ~3.9d) and `fork-cohort` (dispatched ~59.7d). **Self-check cleared** (~17.7h since last success, well under 36h).
+- **P1:** 0 open GitHub issues; 18 open PRs (#13–#38), all in the known bot-managed/tracked set — deduped.
+- **P2:** Notification channels still 0/3 (Discord blocked on missing secret since 09-13) — old, deduped.
+- **P3:** ISS-011 scheduler recovery still partial — `skill-freshness` slipped back over 48h (~52.7h), `fleet-scorecard` (~73h), `skill-health` (~5.8d), `api-health-probe` (~21.2d, frozen) all breaching; weekly/Sunday/Monday/Tuesday cohorts stale.
 
-**No fresh P0 → no notification** (deduped).
+**Overall: 🔴 DEGRADED** (two stuck-dispatched P0s keep it degraded). **No fresh P0 → no notification sent** (deduped).
 
 **Files modified:**
-- `docs/status.md` — regenerated (Overall 🔴 DEGRADED, 26 enabled skills, 2 open issues, next run heartbeat 08:00 UTC; Token pulse omitted — no token-report article).
-- `memory/logs/2026-12-23.md` — appended this run's log.
+- `docs/status.md` — regenerated (DEGRADED, 2 open issues, 26 enabled skills, next run skill-health 18:00 UTC; Token pulse omitted, no token-report file).
+- `memory/logs/2026-12-24.md` — logged findings. Verdict: `HEARTBEAT_OK` not applicable — `STATUS_PAGE=DEGRADED`.
 
-No issue-tracker change (no threshold crossing).
-
-**Follow-up (operator-action-required, unchanged):** manually reset the stale `fork-cohort` + `skill-leaderboard` `dispatched` entries in `memory/cron-state.json` (ISS-012); ship the durable recorder fix (mark cancelled/timed-out runs `failed`) plus the offset-cron / external `workflow_dispatch` backstop.
+**Follow-up (operator-action-required, unchanged):** reset the stale `fork-cohort` + `skill-leaderboard` `dispatched` entries in `memory/cron-state.json`; ship the recorder fix (mark cancelled/timed-out runs `failed`) and the offset-cron / external dispatch backstop.
