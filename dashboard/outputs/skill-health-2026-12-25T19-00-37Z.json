@@ -1,0 +1,157 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Health",
+        "description": "2026-12-25"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "status-section",
+        "sep-1",
+        "stuck-section",
+        "sep-2",
+        "issues-section"
+      ]
+    },
+    "status-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "health-badge",
+        "metrics-container"
+      ]
+    },
+    "health-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "HEALTH: OK",
+        "variant": "default"
+      }
+    },
+    "metrics-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "metric-24-26",
+        "metric-details"
+      ]
+    },
+    "metric-24-26": {
+      "type": "Stat",
+      "props": {
+        "label": "Skills Metric-Healthy",
+        "value": "24/26"
+      }
+    },
+    "metric-details": {
+      "type": "Text",
+      "props": {
+        "text": "All ≥0.92 success rate, 0 consecutive failures; no quality regressions in last 3 days",
+        "variant": "caption"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stuck-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stuck-alert",
+        "stuck-list",
+        "stuck-note"
+      ]
+    },
+    "stuck-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "🕸 STUCK (2) — heartbeat-owned → ISS-012",
+        "type": "warning"
+      }
+    },
+    "stuck-list": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stuck-item-1",
+        "stuck-item-2"
+      ]
+    },
+    "stuck-item-1": {
+      "type": "Text",
+      "props": {
+        "text": "fork-cohort ~61 days — frozen at last_status:dispatched (invisible to success-rate telemetry)"
+      }
+    },
+    "stuck-item-2": {
+      "type": "Text",
+      "props": {
+        "text": "skill-leaderboard ~5 days — frozen at last_status:dispatched (invisible to success-rate telemetry)"
+      }
+    },
+    "stuck-note": {
+      "type": "Text",
+      "props": {
+        "text": "Needs operator cron-state reset to re-dispatch; no Sunday slot can un-stick them while frozen.",
+        "variant": "caption"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "issues-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "issues-open",
+        "issues-resolved"
+      ]
+    },
+    "issues-open": {
+      "type": "Text",
+      "props": {
+        "text": "Open issues: 2 (ISS-011 scheduler quiet window, ISS-012 stuck-dispatched)"
+      }
+    },
+    "issues-resolved": {
+      "type": "Text",
+      "props": {
+        "text": "Resolved this run: 0"
+      }
+    }
+  }
+}

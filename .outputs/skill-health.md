@@ -1,7 +1,5 @@
-*Skill Health — 2026-12-18*
-HEALTH: OK — 25/26 skills healthy (telemetry)
+*Skill Health — 2026-12-25*
+HEALTH: OK — 24/26 skills metric-healthy (all ≥0.92 success rate, 0 consecutive failures; no quality regressions in last 3d).
 
-All telemetry-bearing skills green: success_rate ≥ 0.92, 0 consecutive failures, no failed/degraded/flapping. No new signal since 2026-12-08 (hash unchanged); this is the daily-OK confirmation after a ~10-day skill-health gap (ISS-011 scheduler blackout skipped the 12-09→12-17 18:00 slots).
-
-🕸 fork-cohort STUCK ~54d (dispatched, no outcome) — heartbeat-owned, next un-stick retry Sun 12-21 19:00 → ISS-011
-Open issues: 1 (ISS-011 high) · Resolved this run: 0
+🕸 STUCK (2, heartbeat-owned → ISS-012): fork-cohort ~61d, skill-leaderboard ~5d — both frozen at last_status:dispatched (invisible to success-rate telemetry), need an operator cron-state reset to re-dispatch; no Sunday slot can un-stick them while frozen.
+Open issues: 2 (ISS-011 scheduler quiet window, ISS-012 stuck-dispatched) · Resolved this run: 0
