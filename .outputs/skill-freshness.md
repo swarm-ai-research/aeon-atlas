@@ -1,12 +1,20 @@
-*Skill Freshness — 2026-12-22*
-🔴 FRESHNESS_STALE — 4 of 25 deps flagged across 2 of 26 enabled consumers
+## Summary
 
-Worst:
-- fleet-state ← articles/fork-cohort-*.md (NEVER written, class articles/weekly, sev MISSING, 52d persistent)
-- fleet-state ← articles/fork-release-*.md (NEVER written, class articles/weekly, sev MISSING, 52d persistent)
-- contributor-spotlight ← articles/fork-cohort-*.md (NEVER written, class articles/weekly, sev MISSING, 50d persistent)
+Ran `skill-freshness` for 2026-12-26.
 
-Cleared: operator-scorecard ← articles/fork-contributor-leaderboard-*.md (was STALE → now OK, last run 2026-12-20)
+**Outcome: FRESHNESS_NO_CHANGE** — same 4 persistent MISSING dependencies as the Dec 22 run, within the 7-day dedup window.
 
-Action: Check fork-cohort run history with ./scripts/skill-runs --skill fork-cohort --hours 168
-Full: articles/skill-freshness-2026-12-22.md
+**Flagged (all pre-existing):**
+- `fleet-state` → `articles/fork-cohort-*.md` — MISSING, 56 days persistent
+- `fleet-state` → `articles/fork-release-*.md` — MISSING, 56 days persistent
+- `fleet-state` → `articles/contributor-spotlight-*.md` — MISSING, 56 days persistent
+- `contributor-spotlight` → `articles/fork-cohort-*.md` — MISSING, 54 days persistent
+
+The root cause: `fork-cohort`, `fork-release-tracker`, and `contributor-spotlight` are all enabled on weekly schedules but have never produced article output in this repository. All 22 other consumers are healthy.
+
+**Files written:**
+- `articles/skill-freshness-2026-12-26.md` — full report
+- `memory/topics/skill-freshness-state.json` — updated `last_run_at`
+- `memory/logs/2026-12-26.md` — log entry
+
+Notification suppressed (no change since last run, within 7-day window). No action required unless the operator wants to investigate why `fork-cohort` has never written articles.
