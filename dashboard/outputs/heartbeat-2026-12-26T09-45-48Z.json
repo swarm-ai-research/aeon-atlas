@@ -1,0 +1,227 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat",
+        "description": "System health monitor"
+      },
+      "children": [
+        "alert_degraded",
+        "sep_1",
+        "stack_main_issue",
+        "sep_2",
+        "stack_self_check",
+        "sep_3",
+        "stack_health_checks",
+        "sep_4",
+        "stack_stuck_dispatched",
+        "sep_5",
+        "stack_action"
+      ]
+    },
+    "alert_degraded": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 DEGRADED",
+        "message": "Scheduler quiet window re-fired (ISS-011, 15th turn)"
+      }
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "stack_main_issue": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_impact",
+        "stat_heartbeat_drop"
+      ]
+    },
+    "heading_impact": {
+      "type": "Heading",
+      "props": {
+        "text": "Impact",
+        "level": "h3"
+      }
+    },
+    "stat_heartbeat_drop": {
+      "type": "Stat",
+      "props": {
+        "label": "Heartbeat slots missed (Dec 25)",
+        "value": "3 of 3"
+      }
+    },
+    "sep_2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "stack_self_check": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_self_check",
+        "stat_self_check_breach",
+        "text_self_check_detail"
+      ]
+    },
+    "heading_self_check": {
+      "type": "Heading",
+      "props": {
+        "text": "Self-Check Status",
+        "level": "h3"
+      }
+    },
+    "stat_self_check_breach": {
+      "type": "Stat",
+      "props": {
+        "label": "Time since last run (Dec 24 20:00)",
+        "value": "~37.6h",
+        "delta": "1h41 late",
+        "trend": "down"
+      }
+    },
+    "text_self_check_detail": {
+      "type": "Text",
+      "props": {
+        "text": "First run since Dec 24 20:00, now ~1h41 late",
+        "variant": "caption"
+      }
+    },
+    "sep_3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "stack_health_checks": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_health",
+        "stat_api_health",
+        "stat_fork_first_run",
+        "stat_skill_health"
+      ]
+    },
+    "heading_health": {
+      "type": "Heading",
+      "props": {
+        "text": "Health Checks",
+        "level": "h3"
+      }
+    },
+    "stat_api_health": {
+      "type": "Stat",
+      "props": {
+        "label": "api-health-probe",
+        "value": "~23d frozen",
+        "trend": "down"
+      }
+    },
+    "stat_fork_first_run": {
+      "type": "Stat",
+      "props": {
+        "label": "fork-first-run-alert",
+        "value": "~48h+ overdue",
+        "trend": "down"
+      }
+    },
+    "stat_skill_health": {
+      "type": "Stat",
+      "props": {
+        "label": "skill-health",
+        "value": "recovered",
+        "delta": "~15h",
+        "trend": "up"
+      }
+    },
+    "sep_4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "stack_stuck_dispatched": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_stuck",
+        "text_issue_ref",
+        "stat_fork_cohort",
+        "stat_skill_leaderboard"
+      ]
+    },
+    "heading_stuck": {
+      "type": "Heading",
+      "props": {
+        "text": "Stuck-Dispatched Pair",
+        "level": "h3"
+      }
+    },
+    "text_issue_ref": {
+      "type": "Text",
+      "props": {
+        "text": "Issue: ISS-012",
+        "variant": "caption"
+      }
+    },
+    "stat_fork_cohort": {
+      "type": "Stat",
+      "props": {
+        "label": "fork-cohort",
+        "value": "~61.5d stuck",
+        "trend": "down"
+      }
+    },
+    "stat_skill_leaderboard": {
+      "type": "Stat",
+      "props": {
+        "label": "skill-leaderboard",
+        "value": "~5.7d stuck",
+        "trend": "down"
+      }
+    },
+    "sep_5": {
+      "type": "Separator",
+      "props": {}
+    },
+    "stack_action": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_action",
+        "text_action_detail"
+      ]
+    },
+    "heading_action": {
+      "type": "Heading",
+      "props": {
+        "text": "Operator Action Required",
+        "level": "h3"
+      }
+    },
+    "text_action_detail": {
+      "type": "Text",
+      "props": {
+        "text": "Reset the two stale cron-state 'dispatched' entries + add an offset-cron/external-dispatch backstop",
+        "variant": "body"
+      }
+    }
+  }
+}
