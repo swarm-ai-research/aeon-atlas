@@ -1,0 +1,171 @@
+{
+  "root": "main-card",
+  "state": {},
+  "elements": {
+    "main-card": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Health",
+        "description": "2026-12-26"
+      },
+      "children": [
+        "main-stack"
+      ]
+    },
+    "main-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "health-stat",
+        "separator-1",
+        "stuck-section",
+        "separator-2",
+        "summary-section"
+      ]
+    },
+    "health-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Enabled Skills Healthy",
+        "value": "24/26",
+        "trend": "neutral"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stuck-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stuck-heading",
+        "stuck-alert",
+        "stuck-items"
+      ]
+    },
+    "stuck-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "⚪ 2 Stuck-Dispatched",
+        "level": "h3"
+      }
+    },
+    "stuck-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Heartbeat-Owned (ISS-012)",
+        "message": "Needs an operator cron-state reset to re-dispatch.",
+        "type": "warning"
+      }
+    },
+    "stuck-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stuck-item-1",
+        "stuck-item-2"
+      ]
+    },
+    "stuck-item-1": {
+      "type": "Badge",
+      "props": {
+        "text": "fork-cohort (~62d)",
+        "variant": "outline"
+      }
+    },
+    "stuck-item-2": {
+      "type": "Badge",
+      "props": {
+        "text": "skill-leaderboard (~6d)",
+        "variant": "outline"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "summary-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "summary-heading",
+        "open-issues-block",
+        "resolved-stat"
+      ]
+    },
+    "summary-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Summary",
+        "level": "h3"
+      }
+    },
+    "open-issues-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "open-label",
+        "issues-list"
+      ]
+    },
+    "open-label": {
+      "type": "Text",
+      "props": {
+        "text": "Open issues: 2",
+        "variant": "lead"
+      }
+    },
+    "issues-list": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "issue-iss-011",
+        "issue-iss-012"
+      ]
+    },
+    "issue-iss-011": {
+      "type": "Badge",
+      "props": {
+        "text": "ISS-011 scheduler quiet window",
+        "variant": "secondary"
+      }
+    },
+    "issue-iss-012": {
+      "type": "Badge",
+      "props": {
+        "text": "ISS-012 stuck-dispatched",
+        "variant": "secondary"
+      }
+    },
+    "resolved-stat": {
+      "type": "Text",
+      "props": {
+        "text": "Resolved this run: 0",
+        "variant": "muted"
+      }
+    }
+  }
+}
