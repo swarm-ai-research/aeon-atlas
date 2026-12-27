@@ -1,14 +1,17 @@
+Done. Here's the run summary:
+
 ## Summary
 
-**fork-release-tracker — 2026-10-25**
+**Skill:** `fork-release-tracker`
+**Parent repo:** `aeonfun/diel-cloud` (resolved from API; prior state had `aeonfun/aeon` — `FORK_RELEASE_PARENT_CHANGED` logged, announced array reset)
+**Forks scanned:** 80 of 346 (truncated per cap; sorted by `pushed_at` descending)
+**7-day window:** 2026-12-20 → 2026-12-27
+**New releases found:** 0
+**Status:** `FORK_RELEASE_QUIET` — no fork of `aeonfun/diel-cloud` cut a tagged, non-draft release in the past 7 days.
 
-- **Parent repo**: `aeonfun/aeon` (resolved from `swarm-ai-research/aeon-atlas`'s parent)
-- **Total forks**: 292; scanned top 80 by `pushed_at` desc
-- **Window**: Oct 18–25, 2026
-- **Forks checked for releases**: ~48 (all with `pushed_at >= 2026-10-18`, plus representative sample from the broader top-80 set)
-- **Unreadable**: `unifirer/aeon` (404)
-- **New releases in window**: **0**
-- **Status**: `FORK_RELEASE_QUIET` — no notification sent, no article written
-- **State updated**: `memory/topics/fork-release-state.json` — `parent` and `last_run` persisted; `announced` remains empty (first run baseline)
-
-No fork of `aeonfun/aeon` cut a tagged GitHub release in the past 7 days.
+**Actions taken:**
+- State file updated: parent → `aeonfun/diel-cloud`, `last_run` → 2026-12-27, `announced` remains `[]`
+- No article written (QUIET runs produce no artifact)
+- No notification sent
+- Log entry appended to `memory/logs/2026-12-27.md`
+- Unreadable forks (404): `dajiaohuang/aeonfun-aeon`, `developersystens-bot/aeon`
