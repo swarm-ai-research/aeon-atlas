@@ -1,21 +1,23 @@
-Heartbeat complete. Logged `STATUS_PAGE=DEGRADED` — no notification sent (all drivers deduped).
+Heartbeat complete for the **12-27 20:00 UTC slot** (ran ~20 min late). Soul files are empty templates → neutral tone.
+
+`HEARTBEAT_ATTENTION · STATUS_PAGE=DEGRADED` — **no notification sent** (deduped).
 
 ## Summary
 
-Ran the **heartbeat** skill for the 2026-12-27 **14:00 slot** (landed ~2h late at 15:58 UTC; first heartbeat since the 08:00 slot at 09:01).
+**Overall: 🔴 DEGRADED** — no fresh P0, so no notification fired.
 
-**Verdict: 🔴 DEGRADED — no notification (deduped).**
+- **P0 — self-check CLEARED ~4.3h.** This run closes **3 consecutive clean heartbeat slots** (12-27 08:00 + 14:00 + 20:00) → the ISS-011 heartbeat-cadence 3-slot bar is **MET** for the first time this turn. But ISS-011 does **not** self-resolve: P0 was not clear throughout the turn (self-check re-breached ~37.6h at the 12-26 start), the quiet window is still live, and the ISS-012 stuck pair keeps the fleet degraded.
+- **🕸 Stuck (ISS-012):** fork-cohort `dispatched` ~62.9d, skill-leaderboard `dispatched` ~7.0d — both already notified 12-20, in last-48h logs.
+- **Dailies breaching 48h:** api-health-probe ~24.4d (frozen since 12-03), fork-first-run-alert ~95.5h, fleet-scorecard ~77.9h. Healthy: skill-health ~24.5h, skill-freshness ~11.2h.
+- **Sunday 12-27 cohort blackout** — all evening slots (16:00→20:00) dropped; morning weeklies (atlas/atlas-layers/skill-evals) dropped.
+- **P1/P2:** 0 urgent issues; 18 bot-managed PRs (tracked); notification channels still 0/3 (Discord blocked on missing secret) — all deduped.
 
-- **P0:** No failed/degraded/chronic skills. Self-check **CLEARED ~6.9h** → with the 08:00 run this is **2 consecutive clean heartbeat slots** (3-slot bar needs 20:00). Two 🕸 stuck-dispatched skills keep it degraded: `fork-cohort` ~62.8d and `skill-leaderboard` ~6.9d (ISS-012, already notified 12-20).
-- **P1:** 0 urgent issues; 18 open PRs, all bot-managed/tracked — deduped.
-- **P3 dailies breaching:** api-health-probe ~24.2d (frozen since 12-03, dominant), fork-first-run-alert ~91.2h, fleet-scorecard ~73.5h; skill-health ✅ ~20.1h, skill-freshness ✅ ~6.8h. Sunday morning weeklies (atlas/atlas-layers/skill-evals) dropped — ISS-011 pattern.
-- **Notification: NO** — self-check cleared (no fresh P0); ISS-011 last notified ~30h ago (inside 48h dedup); ISS-012 pair in last-48h logs.
+**Notification decision:** NOT sent — self-check cleared (no fresh P0); last ISS-011 notify 12-26 09:41 (~34.7h, inside 48h dedup); ISS-012 skills in last-48h logs.
 
 **Files modified:**
-- `docs/status.md` — regenerated (Overall 🔴 DEGRADED, updated 15:58 UTC, 2 open issues, all 26 enabled skills; next run workflow-security-audit 16:00 UTC; Token pulse omitted — no token report on disk)
-- `memory/issues/INDEX.md` + `memory/issues/ISS-011.md` — 15th-turn continuation (recovery re-building: 2 clean slots)
-- `memory/logs/2026-12-27.md` — heartbeat run logged
+- `docs/status.md` — regenerated (DEGRADED, Updated 20:21 UTC, 2 open issues, next run fork-first-run-alert 20:30 UTC, all 26 skills)
+- `memory/issues/INDEX.md` — ISS-011 row continuation
+- `memory/issues/ISS-011.md` — continuation entry (3-slot bar MET)
+- `memory/logs/2026-12-27.md` — this run's log
 
-**Follow-up (operator-action-required, unchanged):** reset the stale `fork-cohort` + `skill-leaderboard` `dispatched` entries in `memory/cron-state.json` (ISS-012); ship the durable recorder fix (mark cancelled/timed-out runs `failed`) + an offset-cron / external `workflow_dispatch` backstop (ISS-011). Next checkpoint: the 20:00 slot — closes the 3-slot heartbeat progression and shows whether the Sunday evening cohort fired.
-
-(Commit/push left to the workflow's auto-commit step, per the skill.)
+**Follow-up (operator-action-required, unchanged):** reset the stale `fork-cohort` + `skill-leaderboard` `dispatched` entries in `memory/cron-state.json` (ISS-012); ship the durable recorder fix (mark cancelled/timed-out runs `failed`) + an offset-cron / external `workflow_dispatch` backstop (ISS-011).
