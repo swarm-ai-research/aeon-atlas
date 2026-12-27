@@ -1,14 +1,16 @@
 ## Summary
 
-**Status: `SPOTLIGHT_NO_COHORT_DATA`** — skill exited cleanly without notifying.
+**Status: `SPOTLIGHT_NO_COHORT_DATA` — clean exit, no article written, no notification sent.**
 
 **What happened:**
-- Checked `articles/fork-cohort-*.md` — no files exist (the `fork-cohort` skill has never run or never written its article output).
-- Checked `memory/topics/fork-cohort-state.json` — file does not exist.
-- Per SKILL.md step 2: both sources missing → log `SPOTLIGHT_NO_COHORT_DATA` and exit. The skill cannot fabricate cohort assignments.
+- `var` is empty → `MODE=execute`, `OVERRIDE_FORK=auto`
+- No `articles/fork-cohort-*.md` files exist on disk — `fork-cohort` has been stuck in `dispatched` state since 2026-10-25 (~62.8 days, ISS-012)
+- `memory/topics/fork-cohort-state.json` is absent — the state file was never written either
+- Both data sources absent → cannot pick a fork to feature without fabricating cohort assignments; exited cleanly per skill spec
 
 **Files modified:**
-- `memory/logs/2026-12-20.md` — appended `Contributor Spotlight` log block with `SPOTLIGHT_NO_COHORT_DATA` status.
+- `memory/logs/2026-12-27.md` — appended `SPOTLIGHT_NO_COHORT_DATA` log block
 
-**Follow-up needed:**
-- The `fork-cohort` skill (scheduled Sunday 19:00 UTC) must run successfully and write its article/state before `contributor-spotlight` can produce a recognition post. Once that data exists, the next run of this skill will auto-pick the top POWER fork and produce the full article.
+**Files created:** none
+
+**Follow-up needed (operator action):** Reset `fork-cohort`'s `dispatched` entry in `memory/cron-state.json` (ISS-012) so the skill can run and produce cohort data. Once a fresh `fork-cohort` run completes and writes `memory/topics/fork-cohort-state.json`, the next contributor-spotlight run will auto-pick and feature the top POWER fork.
