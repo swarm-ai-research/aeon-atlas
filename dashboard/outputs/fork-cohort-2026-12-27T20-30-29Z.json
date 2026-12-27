@@ -1,0 +1,169 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Fork Cohort — 2026-12-27 — aeonfun/diel-cloud"
+      },
+      "children": [
+        "cold-start-section",
+        "separator-1",
+        "week-section",
+        "separator-2",
+        "categories-section",
+        "separator-3",
+        "report-link"
+      ]
+    },
+    "cold-start-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-total-forks",
+        "stat-running"
+      ]
+    },
+    "stat-total-forks": {
+      "type": "Stat",
+      "props": {
+        "label": "Total forks",
+        "value": "346"
+      },
+      "children": []
+    },
+    "stat-running": {
+      "type": "Stat",
+      "props": {
+        "label": "Running",
+        "value": "36"
+      },
+      "children": []
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "week-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "week-text",
+        "stat-week-activity"
+      ]
+    },
+    "week-text": {
+      "type": "Text",
+      "props": {
+        "text": "7-day activity",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "stat-week-activity": {
+      "type": "Stat",
+      "props": {
+        "label": "36 of 346 active",
+        "value": "10.4%"
+      },
+      "children": []
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "categories-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "categories-text",
+        "categories-grid"
+      ]
+    },
+    "categories-text": {
+      "type": "Text",
+      "props": {
+        "text": "Fork categories",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "categories-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "sm"
+      },
+      "children": [
+        "badge-power",
+        "badge-active",
+        "badge-stale",
+        "badge-cold"
+      ]
+    },
+    "badge-power": {
+      "type": "Badge",
+      "props": {
+        "text": "POWER 33",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "badge-active": {
+      "type": "Badge",
+      "props": {
+        "text": "ACTIVE 3",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-stale": {
+      "type": "Badge",
+      "props": {
+        "text": "STALE 11",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge-cold": {
+      "type": "Badge",
+      "props": {
+        "text": "COLD 33",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "report-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full report",
+        "href": "articles/fork-cohort-2026-12-27.md",
+        "source": "Fork Cohort"
+      },
+      "children": []
+    }
+  }
+}

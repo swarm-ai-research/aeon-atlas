@@ -429,4 +429,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-26,skill-health,claude-opus-4-8,38,15376,1063161,64882
 2026-12-27,skill-freshness,claude-sonnet-4-6,21,22188,1210657,67074
 2026-12-27,heartbeat,claude-opus-4-8,24,18557,695412,69435
-2026-12-27,fork-release-tracker,claude-sonnet-4-6,43,26522,2558932,62844
+2026-12-27,fork-cohort,claude-sonnet-4-6,18,9861,760251,67529
