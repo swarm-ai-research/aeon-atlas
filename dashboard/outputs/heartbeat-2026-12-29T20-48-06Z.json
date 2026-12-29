@@ -1,0 +1,181 @@
+{
+  "root": "mainCard",
+  "state": {},
+  "elements": {
+    "mainCard": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat Status"
+      },
+      "children": [
+        "mainAlert",
+        "sep1",
+        "breachStack",
+        "sep2",
+        "leaderboardStack",
+        "sep3",
+        "staleStack",
+        "sep4",
+        "recoveryStack",
+        "sep5",
+        "actionAlert"
+      ]
+    },
+    "mainAlert": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 DEGRADED",
+        "message": "Scheduler quiet window (ISS-011, 16th re-dark turn)"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "breachStack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "breachHeading",
+        "breachText"
+      ]
+    },
+    "breachHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Heartbeat Self-Check Breach",
+        "level": "h3"
+      }
+    },
+    "breachText": {
+      "type": "Text",
+      "props": {
+        "text": "Breached ~48h: 5 slots dropped (12-28 ×3 + 12-29 08:00/14:00); this 20:00 run is the first since 12-27 20:21.",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "leaderboardStack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "leaderboardHeading",
+        "leaderboardText"
+      ]
+    },
+    "leaderboardHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Stuck Services",
+        "level": "h3"
+      }
+    },
+    "leaderboardText": {
+      "type": "Text",
+      "props": {
+        "text": "skill-leaderboard 🕸 stuck ~9d (ISS-012)",
+        "variant": "body"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "staleStack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "staleHeading",
+        "staleTable"
+      ]
+    },
+    "staleHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Stale Dailies",
+        "level": "h3"
+      }
+    },
+    "staleTable": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Service",
+          "Staleness"
+        ],
+        "rows": [
+          [
+            "api-health-probe",
+            "~26d (frozen since 12-03)"
+          ],
+          [
+            "fork-first-run-alert",
+            "~6d"
+          ],
+          [
+            "skill-health",
+            "~3d"
+          ],
+          [
+            "skill-freshness",
+            "~2.5d"
+          ]
+        ]
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "recoveryStack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "recoveryHeading",
+        "recoveryText"
+      ]
+    },
+    "recoveryHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Recovered",
+        "level": "h3"
+      }
+    },
+    "recoveryText": {
+      "type": "Text",
+      "props": {
+        "text": "fork-cohort ran clean 12-27 (ISS-012 partial de-escalation)",
+        "variant": "body"
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {}
+    },
+    "actionAlert": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Action Required",
+        "message": "Durable offset-cron / external-dispatch backstop still operator-action-required"
+      }
+    }
+  }
+}
