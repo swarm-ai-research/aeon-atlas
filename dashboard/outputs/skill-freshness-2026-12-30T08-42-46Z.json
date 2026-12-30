@@ -1,0 +1,347 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Freshness — 2026-12-30",
+        "description": "Dependency staleness monitoring"
+      },
+      "children": [
+        "alert-status",
+        "metrics-stack",
+        "sep1",
+        "worst-heading",
+        "worst-list",
+        "sep2",
+        "cleared-section",
+        "sep3",
+        "action-section",
+        "sep4",
+        "full-report"
+      ]
+    },
+    "alert-status": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "FRESHNESS_STALE",
+        "message": "3 of 25 dependencies flagged across 2 of 26 enabled consumers"
+      }
+    },
+    "metrics-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "metric-flagged",
+        "metric-consumers"
+      ]
+    },
+    "metric-flagged": {
+      "type": "Stat",
+      "props": {
+        "label": "Dependencies Flagged",
+        "value": "3"
+      }
+    },
+    "metric-consumers": {
+      "type": "Stat",
+      "props": {
+        "label": "Affected Consumers",
+        "value": "2 of 26"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "worst-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Worst Issues",
+        "level": "h3"
+      }
+    },
+    "worst-list": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "issue1",
+        "issue2",
+        "issue3"
+      ]
+    },
+    "issue1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "issue1-consumer",
+        "issue1-dep",
+        "issue1-badges",
+        "issue1-details"
+      ]
+    },
+    "issue1-consumer": {
+      "type": "Text",
+      "props": {
+        "text": "fleet-state",
+        "variant": "lead"
+      }
+    },
+    "issue1-dep": {
+      "type": "Text",
+      "props": {
+        "text": "articles/fork-release-*.md",
+        "variant": "body"
+      }
+    },
+    "issue1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "issue1-badge-severity",
+        "issue1-badge-class"
+      ]
+    },
+    "issue1-badge-severity": {
+      "type": "Badge",
+      "props": {
+        "text": "MISSING (∞ old)",
+        "variant": "destructive"
+      }
+    },
+    "issue1-badge-class": {
+      "type": "Badge",
+      "props": {
+        "text": "articles/weekly",
+        "variant": "secondary"
+      }
+    },
+    "issue1-details": {
+      "type": "Text",
+      "props": {
+        "text": "First seen 2026-10-31 — no file",
+        "variant": "caption"
+      }
+    },
+    "issue2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "issue2-consumer",
+        "issue2-dep",
+        "issue2-badges",
+        "issue2-details"
+      ]
+    },
+    "issue2-consumer": {
+      "type": "Text",
+      "props": {
+        "text": "fleet-state",
+        "variant": "lead"
+      }
+    },
+    "issue2-dep": {
+      "type": "Text",
+      "props": {
+        "text": "articles/contributor-spotlight-*.md",
+        "variant": "body"
+      }
+    },
+    "issue2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "issue2-badge-severity",
+        "issue2-badge-class"
+      ]
+    },
+    "issue2-badge-severity": {
+      "type": "Badge",
+      "props": {
+        "text": "MISSING (∞ old)",
+        "variant": "destructive"
+      }
+    },
+    "issue2-badge-class": {
+      "type": "Badge",
+      "props": {
+        "text": "articles/weekly",
+        "variant": "secondary"
+      }
+    },
+    "issue2-details": {
+      "type": "Text",
+      "props": {
+        "text": "First seen 2026-10-31 — no file",
+        "variant": "caption"
+      }
+    },
+    "issue3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "issue3-consumer",
+        "issue3-dep",
+        "issue3-badges",
+        "issue3-details"
+      ]
+    },
+    "issue3-consumer": {
+      "type": "Text",
+      "props": {
+        "text": "operator-scorecard",
+        "variant": "lead"
+      }
+    },
+    "issue3-dep": {
+      "type": "Text",
+      "props": {
+        "text": "articles/fork-contributor-leaderboard-*.md",
+        "variant": "body"
+      }
+    },
+    "issue3-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "issue3-badge-severity",
+        "issue3-badge-class"
+      ]
+    },
+    "issue3-badge-severity": {
+      "type": "Badge",
+      "props": {
+        "text": "WARN (240h old)",
+        "variant": "outline"
+      }
+    },
+    "issue3-badge-class": {
+      "type": "Badge",
+      "props": {
+        "text": "articles/weekly",
+        "variant": "secondary"
+      }
+    },
+    "issue3-details": {
+      "type": "Text",
+      "props": {
+        "text": "New this run",
+        "variant": "caption"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "cleared-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cleared-heading",
+        "cleared-items"
+      ]
+    },
+    "cleared-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Cleared Since Last Run",
+        "level": "h3"
+      }
+    },
+    "cleared-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cleared-item1"
+      ]
+    },
+    "cleared-item1": {
+      "type": "Text",
+      "props": {
+        "text": "fleet-state + contributor-spotlight:fork-cohort-*.md (fork-cohort ran 2026-12-27)",
+        "variant": "body"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "action-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "action-heading",
+        "action-text"
+      ]
+    },
+    "action-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Recommended Action",
+        "level": "h3"
+      }
+    },
+    "action-text": {
+      "type": "Text",
+      "props": {
+        "text": "./scripts/skill-runs --skill fork-release-tracker --hours 168",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "full-report": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Report",
+        "href": "articles/skill-freshness-2026-12-30.md",
+        "source": "skill-freshness"
+      }
+    }
+  }
+}

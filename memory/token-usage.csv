@@ -434,4 +434,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-28,fleet-scorecard,claude-sonnet-4-6,16,3355,470366,20160
 2026-12-29,fleet-scorecard,claude-sonnet-4-6,16,3098,471200,19687
 2026-12-29,heartbeat,claude-opus-4-8,22,17481,626596,66811
-2026-12-30,heartbeat,claude-opus-4-8,28,18691,785307,63669
+2026-12-30,skill-freshness,claude-sonnet-4-6,18,27435,1252718,88729
