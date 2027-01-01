@@ -24,6 +24,7 @@
 skills.lock
 
 # Scratch / temp files
+.probe-tmp/
 tmp_*
 *.tmp
 .tmp-*
