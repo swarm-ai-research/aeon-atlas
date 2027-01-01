@@ -1,0 +1,125 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Health",
+        "description": "2027-01-01"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "badge-status",
+        "text-summary",
+        "sep-1",
+        "text-note",
+        "heading-issues",
+        "stack-issues",
+        "sep-2",
+        "stack-stats"
+      ]
+    },
+    "badge-status": {
+      "type": "Badge",
+      "props": {
+        "text": "HEALTH: OK",
+        "variant": "default"
+      }
+    },
+    "text-summary": {
+      "type": "Text",
+      "props": {
+        "text": "26 skills healthy (success ≥0.93, 0 consecutive failures, no fresh errors).",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-note": {
+      "type": "Text",
+      "props": {
+        "text": "2 open issues remain heartbeat-owned (outside skill-health scope).",
+        "variant": "muted"
+      }
+    },
+    "heading-issues": {
+      "type": "Heading",
+      "props": {
+        "text": "Open Issues",
+        "level": "h3"
+      }
+    },
+    "stack-issues": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "alert-iss011",
+        "alert-iss012"
+      ]
+    },
+    "alert-iss011": {
+      "type": "Alert",
+      "props": {
+        "title": "ISS-011: Scheduler quiet window",
+        "message": "Heartbeat dropped 12-31 14:00→01-01 14:00; api-health-probe recovered today, first run since 12-03 after ~28d frozen",
+        "type": "warning"
+      }
+    },
+    "alert-iss012": {
+      "type": "Alert",
+      "props": {
+        "title": "ISS-012: Skill-leaderboard stuck 'dispatched'",
+        "message": "~12d — needs operator cron-state reset",
+        "type": "warning"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-open",
+        "stat-resolved"
+      ]
+    },
+    "stat-open": {
+      "type": "Stat",
+      "props": {
+        "label": "Open issues",
+        "value": "2"
+      }
+    },
+    "stat-resolved": {
+      "type": "Stat",
+      "props": {
+        "label": "Resolved this run",
+        "value": "0"
+      }
+    }
+  }
+}
