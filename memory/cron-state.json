@@ -45,10 +45,10 @@
   },
   "skill-health": {
     "last_dispatch": "2027-01-02T19:13:34Z",
-    "last_status": "dispatched",
-    "last_success": "2027-01-01T18:55:32Z",
-    "total_runs": 21,
-    "total_successes": 21,
+    "last_status": "success",
+    "last_success": "2027-01-02T19:16:41Z",
+    "total_runs": 22,
+    "total_successes": 22,
     "total_failures": 0,
     "consecutive_failures": 0,
     "success_rate": 1
