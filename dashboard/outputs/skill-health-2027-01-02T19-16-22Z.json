@@ -1,0 +1,106 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Health"
+      },
+      "children": [
+        "stack-header",
+        "sep-1",
+        "stack-issues",
+        "sep-2",
+        "text-summary"
+      ]
+    },
+    "stack-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-title",
+        "text-status"
+      ]
+    },
+    "heading-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Skill Health — 2027-01-02",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "text-status": {
+      "type": "Text",
+      "props": {
+        "text": "HEALTH: OK — 26 skills healthy (success-rate scope)",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stack-issues": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-issues-intro",
+        "alert-iss011",
+        "alert-iss012"
+      ]
+    },
+    "text-issues-intro": {
+      "type": "Text",
+      "props": {
+        "text": "2 operator-action issues stay open (heartbeat-owned, outside skill-health's filing scope):",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "alert-iss011": {
+      "type": "Alert",
+      "props": {
+        "title": "ISS-011 scheduler quiet window",
+        "message": "heartbeat dark since 12-31 09:55 (~7 slots dropped); durable offset-cron / external dispatch still needed",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "alert-iss012": {
+      "type": "Alert",
+      "props": {
+        "title": "ISS-012 skill-leaderboard stuck 'dispatched' ~13d",
+        "message": "needs cron-state reset (fork-cohort recovered)",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "text-summary": {
+      "type": "Text",
+      "props": {
+        "text": "Open issues: 2 · Resolved this run: 0",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}
