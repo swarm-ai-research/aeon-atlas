@@ -44,8 +44,8 @@
     "success_rate": 1
   },
   "skill-health": {
-    "last_dispatch": "2027-01-01T18:52:01Z",
-    "last_status": "success",
+    "last_dispatch": "2027-01-02T19:13:34Z",
+    "last_status": "dispatched",
     "last_success": "2027-01-01T18:55:32Z",
     "total_runs": 21,
     "total_successes": 21,
