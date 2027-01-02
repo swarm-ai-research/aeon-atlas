@@ -185,10 +185,10 @@
   },
   "fleet-scorecard": {
     "last_dispatch": "2027-01-02T13:59:18Z",
-    "last_status": "dispatched",
-    "last_success": "2026-12-29T13:10:14Z",
-    "total_runs": 17,
-    "total_successes": 17,
+    "last_status": "success",
+    "last_success": "2027-01-02T14:01:16Z",
+    "total_runs": 18,
+    "total_successes": 18,
     "total_failures": 0,
     "consecutive_failures": 0,
     "success_rate": 1
